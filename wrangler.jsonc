@@ -6,6 +6,10 @@
   "main": "worker/public.ts",
   "compatibility_date": "2026-11-01",
   "previews": {},
+  "routes": [
+    { "pattern": "mim.studio", "custom_domain": true },
+    { "pattern": "www.mim.studio", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist/client",
     "binding": "ASSETS",

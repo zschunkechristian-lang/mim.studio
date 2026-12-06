@@ -28,8 +28,8 @@
     "GITHUB_BASE": "main",
     "GITHUB_BRANCH": "cms/edit",
     // Zero Trust > Settings > Custom Pages shows the team domain; the AUD tag is on the Access application
-    "ACCESS_TEAM_DOMAIN": "",
-    "ACCESS_AUD": ""
+    "ACCESS_TEAM_DOMAIN": "morning-haze-878f.cloudflareaccess.com",
+    "ACCESS_AUD": "590f1ceb91409daf8c87a703f9b76b7f2ad22400b4b6640359a8afcc6fbc2b3a"
   }
   // secrets (kept out of the repo), set with `npx wrangler secret put <NAME> -c wrangler.edit.jsonc`:
   //   GITHUB_TOKEN    fine-grained token, Contents + Pull requests read/write on this repository

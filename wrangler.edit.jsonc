@@ -21,7 +21,7 @@
   },
 
   // read-only listing of the media bucket for "Refresh media" (no S3 keys needed)
-  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "REPLACE-WITH-MIM-BUCKET" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "copi" }],
 
   "vars": {
     "GITHUB_REPO": "zschunkechristian-lang/mim.studio",

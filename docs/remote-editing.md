@@ -46,7 +46,7 @@ Do these in order. Step 3 comes before the Worker is reachable so there is never
 
 ### 2. Cloudflare Worker
 
-1. Fill in `wrangler.edit.jsonc`: `bucket_name` (the R2 bucket behind `assets.mim.studio`: Cloudflare dashboard > R2 > the bucket > Settings > Custom domains), `ALLOWED_EMAILS`,
+1. Fill in `wrangler.edit.jsonc`: `bucket_name` (`copi`, the same bucket as colourful.pictures), `ALLOWED_EMAILS`,
    and later `ACCESS_TEAM_DOMAIN` / `ACCESS_AUD` (step 3).
 2. First deploy:
    ```bash

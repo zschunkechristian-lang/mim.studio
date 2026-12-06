@@ -1,0 +1,293 @@
+{
+  "slug": "playground",
+  "title": "playground – mim.studio",
+  "description": "Experiments, tests and side projects from the studio.",
+  "sections": [
+    {
+      "id": "s00003",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.cz.complexity.01.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slices.02.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slices.01.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00004",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "playground",
+            "file": "./MIM_Playground_cz_gradient_01.mp4"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "playground",
+            "file": "./MIM_Playground_cz_gradient_02.mp4"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.01.mp4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00005",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.01.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.03.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.02.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.04.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00006",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.slitscan.05.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.portraits.01.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.portraits.02.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00007",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.portraits.03.jpg"
+          }
+        },
+        {
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "playground",
+            "file": "./MIM.playground.felt.01.mp4"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.xotq.01.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00008",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.xotq.02.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.barclays.02.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.02.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00009",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.01.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.03.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.04.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.05.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000a",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.06.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.lise.07.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.trident.01.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000b",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "playground",
+            "file": "./MIM.playground.trident.02.jpg.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "playground",
+            "file": "./Mim.CoPiAvatar.01.mp4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000c",
+      "type": "statement",
+      "from": 1,
+      "to": 9,
+      "align": "start",
+      "text": "*or just say hello.\nwe're always happy to connect :)"
+    }
+  ]
+}

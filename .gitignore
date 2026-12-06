@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-edit/
+.DS_Store
+*.log
+.env
+.env.local
+playground-upload/
+.webstudio/

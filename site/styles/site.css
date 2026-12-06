@@ -1,0 +1,573 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   mim.studio – site styles. Light page, PP Rader headings, Work Sans text.
+   Breakpoint: 991px (tablet) and 600px (phone).
+   ────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  --bg: rgb(227 227 224);
+  --fg: rgb(0 0 0);
+  --accent: rgb(0 0 0);
+  --link: inherit;
+  color-scheme: light;
+  --pad: 32px; /* page gutter */
+  --gutter: 32px;
+  --gap: 16px; /* gutter between media cells */
+  --row-h: clamp(340px, 44vw, 780px);
+  --film-w: min(calc(100lvw - 2 * var(--pad)), 1700px);
+  --display: "PP Rader", sans-serif;
+  --text: "Work Sans", Arial, sans-serif;
+  scrollbar-width: none;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-size: 18px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--text);
+  font-weight: 300;
+  line-height: 1.2;
+  background-color: var(--bg);
+  color: var(--fg);
+  overflow-x: clip;
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+a { color: inherit; text-decoration: none; }
+img, video, svg { display: block; }
+button { font: inherit; }
+h1, h2, p { margin: 0; }
+b { font-weight: 700; }
+
+/* ── Page frame ───────────────────────────────────────────────────────── */
+
+.frame { display: block; }
+.content { display: flex; flex-direction: column; min-width: 0; }
+
+/* ── Nav pill ─────────────────────────────────────────────────────────── */
+
+.nav {
+  position: fixed; top: 9px; left: 50%; z-index: 1000; transform: translateX(-50%);
+  display: grid; grid-template-columns: 1fr 1fr 2fr 1fr 1fr; align-items: center; justify-items: center;
+  width: min(450px, calc(100vw - 24px)); height: 45px; padding: 0 clamp(18px, 3.3vw, 48px);
+  border-radius: 80px;
+  background: rgb(235 235 235 / 0.45);
+  -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+  box-shadow: 0 0 1px 1px rgb(255 255 255 / 0.41);
+  color: #111;
+}
+.nav__link { font-family: var(--display); font-weight: 300; font-size: 25.6px; line-height: 1; transition: opacity 0.2s; }
+.nav__link:hover, .nav__link[aria-current="page"] { opacity: 0.55; }
+.nav__logo { display: flex; width: 100%; max-width: 151px; height: 33px; }
+.nav__logo span, .nav__logo svg { width: 100%; height: 100%; }
+
+/* ── Home: full-screen reel and intro ─────────────────────────────────── */
+
+.reel { position: relative; width: 100%; height: 100svh; overflow: hidden; }
+.reel > .media { width: 100%; height: 100%; }
+
+.statement {
+  display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--gap);
+  width: 100%; padding: 0 var(--pad);
+}
+.statement__text {
+  grid-row: 1; grid-column: var(--from) / var(--to);
+  margin: 12lvh 0;
+  font-family: var(--display); font-weight: 300;
+  font-size: clamp(2rem, 4.5vw, 4.9rem); line-height: 1; letter-spacing: 0.02em;
+  text-wrap: pretty;
+}
+.statement__text p { margin: 0; }
+.statement__text b { font-weight: 700; }
+.statement--start .statement__text { text-align: start; }
+.statement--center .statement__text { text-align: center; }
+.statement--end .statement__text { text-align: end; }
+
+/* ── Project hero ─────────────────────────────────────────────────────── */
+
+.hero { display: block; }
+.hero__media { position: relative; width: 100%; height: 100svh; overflow: hidden; }
+.hero__media > .media { width: 100%; height: 100%; }
+.hero__text {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 427px)) 1fr; column-gap: 70px; row-gap: 28px;
+  padding: 40px var(--pad) 0;
+}
+.hero__title {
+  grid-column: 1 / -1;
+  font-family: var(--display); font-weight: 400; font-size: clamp(3rem, 5vw, 4.5rem); line-height: 1; letter-spacing: 0;
+}
+.hero__text > div { display: contents; }
+.hero__intro { grid-column: 1 / 3; columns: 2 427px; column-gap: 70px; font-size: 18.72px; line-height: 1.2; font-weight: 300; }
+.hero__intro p { margin: 0 0 1em; break-inside: avoid; }
+.hero__credit { display: none; }
+
+/* ── Credits ──────────────────────────────────────────────────────────── */
+
+.credits-wrap { width: 100%; padding: 40px var(--pad) 0; }
+.credits {
+  display: grid; grid-template-columns: 0.7fr 0.7fr 1fr 1.2fr 2fr; column-gap: 40px; row-gap: 20px; margin: 0;
+  padding-top: 20px; border-top: 1px solid rgb(0 0 0 / 0.25);
+}
+.credit { grid-column: span 1; min-width: 0; }
+.credit:nth-child(n) { grid-column: auto; }
+.credit dt { font-size: 21.6px; font-weight: 500; line-height: 1.2; }
+.credit dd { margin: 0; font-size: 21.6px; font-weight: 200; line-height: 1.2; }
+
+/* ── Film (master player) ─────────────────────────────────────────────── */
+
+/* ── Film (master player) ─────────────────────────────────────────────── */
+
+.film {
+  display: block;
+  width: 100%;
+  margin-top: 5lvh;
+  margin-bottom: 2lvh;
+}
+.film__inner {
+  position: relative;
+  margin: 0 auto;
+  width: var(--film-w);
+  aspect-ratio: 16 / 9;
+}
+.film__inner > .player {
+  position: absolute;
+  inset: 0;
+  height: auto;
+}
+
+.player {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  transform: translateZ(0);
+  will-change: transform;
+}
+.player video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+.player__toggle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2em;
+  cursor: none;
+  mix-blend-mode: difference;
+  z-index: 2;
+}
+.player__toggle:focus-visible,
+.player__fullscreen:focus-visible,
+.player__bar:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+/* while playing the button is invisible (the clip itself is the click target) but stays in the tab order */
+.player__toggle.is-playing {
+  opacity: 0;
+  pointer-events: none;
+}
+.player__toggle.is-playing:focus-visible {
+  opacity: 1;
+}
+.player__toggle svg {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+.player__fullscreen {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2em;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+  mix-blend-mode: difference;
+  z-index: 3;
+  -webkit-tap-highlight-color: transparent;
+}
+.player__bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.6em;
+  z-index: 4;
+  mix-blend-mode: difference;
+  touch-action: none; /* a horizontal drag scrubs instead of scrolling */
+  cursor: pointer;
+}
+/* the bar is thin; this makes the touchable area 44px tall */
+.player__bar::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 44px;
+}
+.player__fill {
+  height: 100%;
+  width: 100%;
+  background: #ccc;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+
+/* ── Carousel ─────────────────────────────────────────────────────────── */
+
+.carousel {
+  width: 100%;
+  margin-bottom: var(--gutter);
+}
+.carousel__stage {
+  position: relative;
+  width: 100%;
+  height: var(--row-h);
+  overflow: hidden;
+  cursor: none;
+  touch-action: pan-y; /* horizontal swipes belong to the carousel, vertical ones still scroll the page */
+}
+.carousel__stage:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+/* previous / next buttons for keyboards and screen readers: in the page, but not visible */
+.carousel__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.carousel {
+  position: relative;
+}
+.carousel__track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transform: translateX(-100%);
+}
+.carousel__track--moving {
+  /* gentle ease-in, long strong ease-out */
+  transition: transform 2000ms cubic-bezier(0.35, 0, 0.1, 1);
+}
+.carousel__slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.carousel__slide img,
+.carousel__slide video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.carousel__counter {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: var(--gutter);
+  color: #fff;
+  mix-blend-mode: difference; /* sits on the images, so it blends with them */
+  font-family: "PP Rader", sans-serif;
+  font-weight: 300;
+  font-size: 3em;
+  line-height: 1;
+  pointer-events: none;
+}
+/* ── Media rows ───────────────────────────────────────────────────────── */
+
+.row {
+  margin-bottom: var(--gutter);
+}
+.row__grid {
+  display: grid;
+  height: var(--row-h); /* rows with two lines split it between them */
+  grid-auto-rows: minmax(0, 1fr);
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: var(--gap);
+  row-gap: var(--gap);
+}
+.row--compact .row__grid {
+  height: calc(var(--row-h) * 0.4);
+}
+.cell {
+  grid-column: span var(--span);
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.cell > .media,
+.hero__media > .media,
+.feature > .media,
+.tile > .media {
+  width: 100%;
+  height: 100%;
+}
+/* a row cell holding text instead of media (e.g. a statement beside a clip) */
+.cell--text {
+  mix-blend-mode: difference;
+  overflow: visible;
+}
+.cell__text {
+  color: #fff;
+  font-family: "PP Rader", sans-serif;
+  font-weight: 300;
+  font-size: clamp(1.8rem, 3lvw, 3.2rem);
+  line-height: 1.2;
+  letter-spacing: 0.1rem;
+  text-wrap: pretty;
+}
+.cell__text p {
+  margin: 0 0 2rem;
+}
+.media {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.media video,
+.media img {
+  position: relative; /* above the skeleton */
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, center);
+}
+
+/* ── Media skeleton ───────────────────────────────────────────────────
+   A neutral tone with a 45deg band sweeping top-left to bottom-right, behind the clip or still until its
+   first frame is shown. Band length, travel and duration are set per slot in components/Media.tsx so the
+   band moves at the same speed in every slot. Before hydration only the tone shows. */
+.media:not(.media--empty)::before,
+.media:not(.media--empty)::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.media:not(.media--empty)::before {
+  inset: 0;
+  background: color-mix(in srgb, var(--fg) 8%, var(--bg));
+}
+.media:not(.media--empty)::after {
+  left: calc(var(--sk-band, 0px) / -2);
+  top: calc(var(--sk-len, 0px) / -2);
+  width: var(--sk-band, 0px);
+  height: var(--sk-len, 0px);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--fg) 10%, transparent) 50%, transparent);
+  transform: translate(var(--sk-from, 0px), var(--sk-from, 0px)) rotate(45deg);
+  animation: skeleton-sweep var(--sk-dur, 2s) ease-in-out infinite;
+}
+@keyframes skeleton-sweep {
+  to { transform: translate(var(--sk-to, 0px), var(--sk-to, 0px)) rotate(45deg); }
+}
+.media[data-loaded]::before,
+.media[data-loaded]::after {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .media:not(.media--empty)::after { display: none; }
+}
+
+
+.row:not(.tiles) .row__grid { padding: 0 var(--pad); }
+.carousel { padding: 0 var(--pad); }
+
+/* ── Project grid tiles ───────────────────────────────────────────────── */
+
+.tiles { margin: 0 0 160px; }
+.tiles .row__grid {
+  height: auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 64px; row-gap: 80px;
+  grid-auto-rows: auto; align-items: start; padding: 0 var(--pad);
+}
+.tile { display: flex; flex-direction: column; grid-column: span var(--span); min-width: 0; }
+.tile--center { align-self: center; }
+.tile--end { align-self: end; }
+.tile__media { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; }
+.tile__media > .media { position: absolute; inset: 0; }
+.tile__caption { margin-top: 14px; max-width: 432px; }
+.tile__title { font-family: var(--display); font-weight: 400; font-size: 43.2px; line-height: 1; letter-spacing: 0.02em; }
+.tile__text { margin-top: 18px; font-size: 24px; line-height: 1.2; font-weight: 300; }
+.tile[style*="--span:12"], .tile[style*="--span: 12"] { flex-direction: row; align-items: flex-end; gap: 40px; }
+.tile[style*="--span:12"] .tile__media, .tile[style*="--span: 12"] .tile__media { flex: 1 1 auto; width: auto; }
+.tile[style*="--span:12"] .tile__caption, .tile[style*="--span: 12"] .tile__caption { flex: 0 0 min(300px, 24%); margin: 0; }
+.tile:hover .tile__title { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+
+.explore { padding: 18vh var(--pad) 8vh; }
+.explore h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.6rem, 5vw, 4.5rem); line-height: 1; }
+
+/* ── Contact block ────────────────────────────────────────────────────── */
+
+.footer { min-height: min(100svh, 820px); display: flex; padding: 80px var(--pad) 40px; }
+.footer__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 64px; width: 100%; }
+.footer__col { display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
+.footer__heading { font-family: var(--display); font-weight: 300; font-size: clamp(2.6rem, 4.5vw, 4.05rem); line-height: 1; letter-spacing: 0.02em; max-width: 12em; }
+.footer__heading b { font-weight: 700; }
+.footer__address { margin-top: 28px; font-size: 18.72px; line-height: 1.2; font-weight: 300; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 24px 64px; font-size: 18.72px; font-weight: 400; text-transform: uppercase; }
+.footer__links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.form { display: flex; flex-direction: column; gap: 32px; }
+.form__row { display: grid; grid-template-columns: 5.5em 1fr; align-items: baseline; gap: 16px; border-bottom: 1px solid rgb(0 0 0 / 0.5); padding-bottom: 12px; font-size: 32px; font-weight: 400; line-height: 1.2; }
+.form__row--message { align-items: start; flex: 1; min-height: 8em; }
+.form input:not([type="submit"]), .form textarea {
+  font: inherit; font-weight: 300; color: inherit; background: transparent; border: 0; border-radius: 0; padding: 0; width: 100%; min-width: 0; outline: none; resize: none;
+}
+.form textarea { height: 100%; min-height: 6em; }
+.form ::placeholder { color: rgb(0 0 0 / 0.35); }
+.form__row:focus-within { border-bottom-color: #000; }
+.form__trap { position: absolute !important; left: -9999px; width: 1px !important; height: 1px; opacity: 0; }
+.form__foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.form__status { font-size: 16px; font-weight: 400; max-width: 32ch; }
+.form button {
+  font-family: var(--text); font-size: 32px; font-weight: 400; line-height: 1.15; color: #fff; background: #000; border: 0; padding: 22px 56px; cursor: pointer;
+}
+.form button:disabled { opacity: 0.5; }
+.form button:hover:not(:disabled) { background: #222; }
+
+/* ── Tablet and below ─────────────────────────────────────────────────── */
+
+@media (max-width: 991px) {
+  :root { --pad: 20px; --gutter: 20px; --row-h: clamp(260px, 62vw, 640px); }
+  .nav__link { font-size: 22px; }
+  .hero__text { grid-template-columns: 1fr; }
+  .hero__intro { grid-column: 1; columns: 1; }
+  .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .row__grid { column-gap: 24px; row-gap: 56px; }
+  .tiles { margin-bottom: 100px; }
+  .tile { grid-column: 1 / -1; }
+  .tile__caption { max-width: none; }
+  .tile__title { font-size: 34px; }
+  .tile__text { font-size: 19px; }
+  .tile[style*="--span:12"], .tile[style*="--span: 12"] { flex-direction: column; align-items: stretch; gap: 0; }
+  .tile[style*="--span:12"] .tile__media, .tile[style*="--span: 12"] .tile__media { width: 100%; }
+  .tile[style*="--span:12"] .tile__caption, .tile[style*="--span: 12"] .tile__caption { margin-top: 14px; flex: none; }
+  .footer__grid { grid-template-columns: 1fr; row-gap: 56px; }
+  .footer__heading { max-width: none; }
+  .form__row { font-size: 24px; grid-template-columns: 5em 1fr; }
+  .form button { font-size: 24px; padding: 16px 40px; }
+  .row__grid { grid-template-columns: repeat(6, 1fr); height: auto; }
+  .cell { grid-column: span min(var(--span), 6); aspect-ratio: 4 / 3; }
+  .row--compact .row__grid { height: auto; }
+}
+@media (max-width: 600px) {
+  .nav { height: 40px; }
+  .nav__link { font-size: 18px; }
+  .nav__logo { height: 26px; }
+  .row__grid { grid-template-columns: 1fr; }
+  .cell { grid-column: 1; }
+  .statement__text { grid-column: 1 / -1; }
+}
+
+/* ── Cursor ───────────────────────────────────────────────────────────── */
+
+.custom-cursor {
+  position: fixed;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  pointer-events: none;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%) translateZ(0);
+  opacity: 0;
+  transition:
+    transform 0.15s ease-out,
+    width 0.3s cubic-bezier(0.2, 0, 0, 1),
+    height 0.3s cubic-bezier(0.2, 0, 0, 1),
+    border-radius 0.3s ease,
+    clip-path 0.3s ease,
+    opacity 0.15s ease;
+  z-index: 99999;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  isolation: isolate;
+  will-change: transform;
+}
+.custom-cursor.is-right {
+  width: 2lvw;
+  height: 2lvw;
+  border-radius: 0;
+  clip-path: polygon(15% 5%, 15% 95%, 95% 50%);
+}
+.custom-cursor.is-left {
+  width: 2lvw;
+  height: 2lvw;
+  border-radius: 0;
+  clip-path: polygon(85% 5%, 85% 95%, 5% 50%);
+}
+.custom-cursor.hover {
+  width: 48px;
+  height: 48px;
+}
+body.has-fine-pointer {
+  cursor: none;
+}
+body.has-fine-pointer .custom-cursor {
+  opacity: 1;
+}
+body.has-fine-pointer a,
+body.has-fine-pointer button,
+body.has-fine-pointer input,
+body.has-fine-pointer textarea,
+body.has-fine-pointer select,
+body.has-fine-pointer [role="button"] {
+  cursor: none !important;
+}
+
+/* ── Page transitions ─────────────────────────────────────────────────────
+   Done in script (lib/page-motion.ts): the content and footer fade out and rise, the next page's
+   fade in and rise into place; the sidebar is never touched. When a project tile is opened, the
+   hero clip is parked on top of the tile (below) until lib/fly.ts grows it into the header. */
+:root[data-vt-fly] .hero__media > .media {
+  position: fixed;
+  z-index: 40;
+  left: var(--vt-x);
+  top: var(--vt-y);
+  width: var(--vt-w);
+  height: var(--vt-h);
+  transition: opacity 50ms linear; /* fades in over the lifted tile clip once it is playing */
+}
+/* invisible until it is really playing (see lib/fly.ts): until then the lifted tile clip stays in view,
+   so the hero's poster frame never shows */
+:root[data-vt-fly]:not([data-vt-ready]) .hero__media > .media {
+  opacity: 0;
+}
+

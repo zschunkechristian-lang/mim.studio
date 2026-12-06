@@ -1,0 +1,20 @@
+// The public site: static files from dist/client plus the contact form endpoint (worker/public.ts).
+// Deploy:  npm run build && npx wrangler deploy
+// Secret:  npx wrangler secret put RESEND_API_KEY   (see docs/deploy.md)
+{
+  "name": "mim-studio",
+  "main": "worker/public.ts",
+  "compatibility_date": "2026-11-01",
+  "previews": {},
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // only the form endpoint runs the Worker; every other path is a static file
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "CONTACT_TO": "hi@mim.studio",
+    "CONTACT_FROM": "mim.studio <website@mim.studio>"
+  }
+}

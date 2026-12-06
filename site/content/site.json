@@ -1,0 +1,291 @@
+{
+  "explore": "explore more projects",
+  "contact": {
+    "heading": "Do you want to know more or have an idea that needs to be told?\n**Let's talk about it.**",
+    "address": "Based in Berlin.\nInternational Friends&Family.\nAvailable Worldwide.",
+    "links": [
+      {
+        "href": "https://www.instagram.com/",
+        "label": "🡢 Instagram"
+      },
+      {
+        "href": "https://www.linkedin.com/",
+        "label": "🡢 LinkedIn"
+      },
+      {
+        "href": "mailto:hi@mim.studio",
+        "label": "🡢 hi@mim.studio"
+      }
+    ]
+  },
+  "projectGrid": [
+    {
+      "tiles": [
+        {
+          "href": "/projects/galvany",
+          "title": [
+            "galvany"
+          ],
+          "text": "Galvany asked us what it would take to make their brand feel as 'effortless' as their technology.",
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.galvany.website.header_h264.mp4",
+            "webm": "./MIM.galvany.website.header_av1.webm",
+            "poster": "./MIM.galvany.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "href": "/projects/lavita",
+          "title": [
+            "lavita"
+          ],
+          "text": "\"Health is something you only notice when it's missing.\" We built a miniature world to make the invisible visible.",
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.lavita.website.header_h264.mp4",
+            "webm": "./MIM.lavita.website.header_av1.webm",
+            "poster": "./MIM.lavita.website.header.poster.jpg"
+          }
+        },
+        {
+          "href": "/projects/zdf",
+          "title": [
+            "zdf"
+          ],
+          "text": "Spring has sprung. What better way to celebrate than to use our digital sewing machines to drape the world of the \"Lerchenberg\" in soft, flowing fabric.",
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.zdf.website.header_h264.mp4",
+            "webm": "./MIM.zdf.website.header_av1.webm",
+            "poster": "./MIM.zdf.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "zeiss"
+          ],
+          "text": "Don't just present; pitch! For their launch we took this credo to heart and created a launch video that highlighted the software's features in a beautiful and compelling way.",
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.zeiss.website.header_h264.mp4",
+            "webm": "./MIM.zeiss.website.header_av1.webm",
+            "poster": "./MIM.zeiss.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "walter knoll"
+          ],
+          "text": "A chair can be more than a seating device. We helped Walter Knoll shine the right light on their Sheru line.",
+          "align": "end",
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.sheru.website.header_h264.mp4",
+            "webm": "./MIM.sheru.website.header_av1.webm",
+            "poster": "./MIM.sheru.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "microsoft"
+          ],
+          "text": "What if you want to tell a story but all you have is shapes? We developed this unique approach for Microsoft to talk about one of their products.",
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.microsoft.website.header_h264.mp4",
+            "webm": "./MIM.microsoft.website.header_av1.webm",
+            "poster": "./MIM.microsoft.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "pitch"
+          ],
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.pitch.website.header_h264.mp4",
+            "webm": "./MIM.pitch.website.header_av1.webm",
+            "poster": "./MIM.pitch.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "eucerin"
+          ],
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.eucerin.website.header_h264.mp4",
+            "webm": "./MIM.eucerin.website.header_av1.webm",
+            "poster": "./MIM.eucerin.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "mercedes"
+          ],
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.mercedes.website.header_h264.mp4",
+            "webm": "./MIM.mercedes.website.header_av1.webm",
+            "poster": "./MIM.mercedes.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "helfende hand"
+          ],
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.hh.website.header_h264.mp4",
+            "webm": "./MIM.hh.website.header_av1.webm",
+            "poster": "./MIM.hh.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "rowa"
+          ],
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./rowa.hh.website.header_h264.mp4",
+            "webm": "./MIM.rowa.website.header_av1.webm",
+            "poster": "./MIM.rowa.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "look"
+          ],
+          "text": "We translated Galvany's tech-forward approach to saving the climate on a budget into a range of visual assets for their primary sales funnels.",
+          "align": "end",
+          "span": 3,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.look.website.header_h264.mp4",
+            "webm": "./MIM.look.website.header_av1.webm",
+            "poster": "./MIM.look.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "weleda"
+          ],
+          "align": "end",
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.weleda.website.header_h264.mp4",
+            "webm": "./MIM.weleda.website.header_av1.webm",
+            "poster": "./MIM.weleda.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "seabob"
+          ],
+          "align": "end",
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.seabob.website.header_h264.mp4",
+            "webm": "./MIM.seabob.website.header_av1.webm",
+            "poster": "./MIM.seabob.website.header.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "tiles": [
+        {
+          "title": [
+            "paypal"
+          ],
+          "text": "What if a PayPal was made out of paper? We crafted an elaborate digital papercut animation for one of the world's biggest financial services.",
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.paypal.website.header_h264.mp4",
+            "webm": "./MIM.paypal.website.header_av1.webm",
+            "poster": "./MIM.paypal.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "green ice"
+          ],
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.greenice.website.header_h264.mp4",
+            "webm": "./MIM.greenice.website.header_av1.webm",
+            "poster": "./MIM.greenice.website.header.poster.jpg"
+          }
+        },
+        {
+          "title": [
+            "lition"
+          ],
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "headers",
+            "file": "./MIM.lition.website.header_h264.mp4",
+            "webm": "./MIM.lition.website.header_av1.webm",
+            "poster": "./MIM.lition.website.header.poster.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

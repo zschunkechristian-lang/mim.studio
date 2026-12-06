@@ -1,0 +1,378 @@
+{
+  "slug": "galvany",
+  "title": "GALVANY – Brand",
+  "description": "GALVANY came to us for a hero video but stayed to reshape how they talk about their business. Film, illustration, app and UX/UI for a heat pump subscription.",
+  "sections": [
+    {
+      "id": "s0000d",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "headers",
+        "file": "./MIM.galvany.website.header_h264.mp4",
+        "webm": "./MIM.galvany.website.header_av1.webm",
+        "poster": "./MIM.galvany.website.header.poster.jpg"
+      },
+      "title": "galvany",
+      "intro": [
+        "GALVANY came to us for a hero video but stayed to reshape how they talk about their business.",
+        "They're reinventing heat pump access - think monthly subscription instead of massive upfront costs. Distributed nodes across neighborhoods that optimize each other's efficiency. Good concept, great cause, but hard to visualize.",
+        "We took the challenge and the more focused our visual approach became, the more they liked it.",
+        "Their leadership started using our renders in internal meetings because our visual work clarified things they'd been struggling to articulate for months.",
+        "We expanded into contributing to their full rebrand. Website illustrations, App & UX/UI. The kind of collaboration where the lines blur between \"deliverables\" and actual partnership.",
+        "These projects, where your work changes how a client sees themselves, not just how others see them, are the reason we love what we do."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "s0000e",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "GALVANY"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2025/26"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Markus Trautmann",
+            "Stephanie Baumgarte"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Philipp Brates",
+            "Remo Gabacciani",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0000f",
+      "type": "film",
+      "project": "galvany",
+      "file": "GALVANY_4K_MASTER_v009_h264.mp4",
+      "webm": "GALVANY_4K_MASTER_v009_av1.webm",
+      "poster": "./stills/MIM.Galvany.stills.F3.jpg"
+    },
+    {
+      "id": "s0000g",
+      "type": "statement",
+      "from": 1,
+      "to": 10,
+      "align": "start",
+      "text": "We developed a sophisticated visual language for the brand that hinged on bold contrast and a subtle blend of physical materials."
+    },
+    {
+      "id": "s0000h",
+      "type": "carousel",
+      "frames": [
+        "MIM.Galvany.Process.F10.jpg",
+        "MIM.Galvany.Process.F28.jpg",
+        "MIM.Galvany.Process.F43.jpg",
+        "MIM.Galvany.Process.F52.jpg",
+        "MIM.Galvany.Process.F45.jpg",
+        "MIM.Galvany.Process.F49.jpg"
+      ],
+      "project": "galvany"
+    },
+    {
+      "id": "s0000i",
+      "type": "statement",
+      "from": 1,
+      "to": 6,
+      "align": "start",
+      "text": "We leaned heavily into the visual language of architectural illustrations and combined it with a sense of modern technology."
+    },
+    {
+      "id": "s0000j",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.heatmap.02_h264.mp4",
+            "webm": "MIM.galvany.heatmap.02_av1.webm",
+            "poster": "MIM.galvany.heatmap.02.poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.clip.04_h264.mp4",
+            "webm": "MIM.galvany.clip.04_av1.webm",
+            "poster": "MIM.galvany.clip.04.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000k",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "start",
+      "text": "Afterwards we applied these visual principles to Galvany's app, achieving a consistent brand impression for their users."
+    },
+    {
+      "id": "s0000l",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.UXUI.F1.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.UXUI.F2.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.UXUI.F3.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.UXUI.F5.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000m",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "start",
+      "text": "**process**"
+    },
+    {
+      "id": "s0000n",
+      "type": "statement",
+      "from": 1,
+      "to": 6,
+      "align": "start",
+      "text": "We based our explorative process on our initial vision for Galvany.\n\nTheir enthusiasm for creative freedom led to many visual discoveries along the project."
+    },
+    {
+      "id": "s0000o",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.clip.06_h264.mp4",
+            "webm": "MIM.galvany.clip.06_av1.webm",
+            "poster": "MIM.galvany.clip.06.poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F19.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000p",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.clip.08_h264.mp4",
+            "webm": "MIM.galvany.clip.08_av1.webm",
+            "poster": "MIM.galvany.clip.08.poster.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.galvany.process.F68.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.clip.07_h264.mp4",
+            "webm": "MIM.galvany.clip.07_av1.webm",
+            "poster": "MIM.galvany.clip.07.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000q",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F66.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F32.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F57.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F59.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000r",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F23.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F34.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F25.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F28.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000s",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F29.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F38.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F45.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F48.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0000t",
+      "type": "row",
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F31.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

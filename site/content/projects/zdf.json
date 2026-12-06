@@ -1,0 +1,305 @@
+{
+  "slug": "zdf",
+  "title": "ZDF",
+  "description": "Seasonal branding animations for ZDF: embroidered grass, linen-textured figures and crafted flowers replace the knitted blanket of snow.",
+  "sections": [
+    {
+      "id": "s0000u",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "headers",
+        "file": "./MIM.zdf.website.header_h264.mp4",
+        "webm": "./MIM.zdf.website.header_av1.webm",
+        "poster": "./MIM.zdf.website.header.poster.jpg"
+      },
+      "title": "zdf",
+      "intro": [
+        "We've been working with ZDF for a while now on their seasonal branding, creating bespoke animations for their spring and summer slots. The initial idea was to reimagine the \"Lerchenberg\", where the ZDF resides, in a miniature world. Knitted hills, wool-textured characters, little wooden details. Handmade, lived-in, specific.",
+        "We pulled apart the knitted blanket of snow and revealed different, lighter materials: embroidered grass instead of snow, linen-textured figures and intricate crafted flowers.",
+        "Embedded in this world were some prominent faces of the ZDF programming, reimagined as puppets brought to life by digital strings.",
+        "What we cared about most was that this miniature world rewarded attention. We created something with enough going on that a viewer catching it for the twentieth time between programs might still notice something they hadn't before. That kind of density takes a while to build, and it only works when the client is willing to be in the weeds with you. The ZDF team was.",
+        "The spring campaign ended up feeling like a breath of fresh air with its handmade quality. ZDF's visual identity got a little more layered, and viewers who'd grown up with the channel had something that acknowledged that history without being sentimental about it."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "s0000v",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "ZDF"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2025/26"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke",
+            "Saskia Kretzschmann"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Stephanie Baumgarte"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Philipp Brates",
+            "Ignas Blažys",
+            "Quinten Delahaye",
+            "Tania Shapovalova",
+            "Anastasiia Vorobeva",
+            "Guilherme Todorov",
+            "Saskia Kretzschmann",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0000w",
+      "type": "film",
+      "project": "zdf",
+      "file": "MIM.zdf.website.30sec.2026.16by9_h264.mp4",
+      "webm": "MIM.zdf.website.30sec.2026.16by9_av1.webm",
+      "poster": "MIM.zdf.website.30sec.2026.16by9.poster.jpg"
+    },
+    {
+      "id": "s0000x",
+      "type": "statement",
+      "from": 1,
+      "to": 10,
+      "align": "start",
+      "text": "In the middle of winter, right before Christmas we sought refuge in creating a digital spring that wasn't supposed to feel digital at all."
+    },
+    {
+      "id": "s0000y",
+      "type": "statement",
+      "from": 1,
+      "to": 6,
+      "align": "start",
+      "text": "Half the fun was in reintroducing analog imperfections to our perfect digital images."
+    },
+    {
+      "id": "s0000z",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F12.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.03_h264.mp4",
+            "webm": "MIM.zdf.website.clip.03_av1.webm",
+            "poster": "MIM.zdf.website.clip.03.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00010",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F10.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F13.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.06_h264.mp4",
+            "webm": "MIM.zdf.website.clip.06_av1.webm",
+            "poster": "MIM.zdf.website.clip.06.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00011",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "start",
+      "text": "The first seasonal animation was beloved by the audience, so we extended it for a second."
+    },
+    {
+      "id": "s00012",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F19.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00013",
+      "type": "statement",
+      "from": 1,
+      "to": 7,
+      "align": "start",
+      "text": "By keeping the structure that the audience loved the first time, we made it easy for them to reconnect."
+    },
+    {
+      "id": "s00014",
+      "type": "film",
+      "project": "zdf",
+      "file": "./ZDF_Fruehling26_30sec.mp4"
+    },
+    {
+      "id": "s00015",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "start",
+      "text": "**process**"
+    },
+    {
+      "id": "s00016",
+      "type": "carousel",
+      "frames": [
+        "./ZDF_Ostern_2025_Storyboard_F01.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F02.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F03.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F04.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F05.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F06.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F07.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F08c.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F09.jpg"
+      ],
+      "project": "zdf"
+    },
+    {
+      "id": "s00017",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F03.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F05.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00018",
+      "type": "row",
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.04_h264.mp4",
+            "webm": "MIM.zdf.website.clip.04_av1.webm",
+            "poster": "MIM.zdf.website.clip.04.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s00019",
+      "type": "statement",
+      "from": 1,
+      "to": 8,
+      "align": "start",
+      "text": "There is a certain kind of magic in seeing our vision come to life."
+    },
+    {
+      "id": "s0001a",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.bts.01_h264.mp4",
+            "webm": "MIM.zdf.website.bts.01_av1.webm",
+            "poster": "MIM.zdf.website.bts.01.poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F15.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0001b",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.02_h264.mp4",
+            "webm": "MIM.zdf.website.clip.02_av1.webm",
+            "poster": "MIM.zdf.website.clip.02.poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F17.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

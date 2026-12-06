@@ -1,0 +1,268 @@
+{
+  "base": "https://assets.mim.studio/website",
+  "projects": {
+    "galvany": {
+      "stills": [
+        "MIM.Galvany.Process.F10.jpg",
+        "MIM.Galvany.Process.F19.jpg",
+        "MIM.Galvany.Process.F23.jpg",
+        "MIM.Galvany.Process.F25.jpg",
+        "MIM.Galvany.Process.F28.jpg",
+        "MIM.Galvany.Process.F29.jpg",
+        "MIM.Galvany.Process.F31.jpg",
+        "MIM.Galvany.Process.F32.jpg",
+        "MIM.Galvany.Process.F34.jpg",
+        "MIM.Galvany.Process.F38.jpg",
+        "MIM.Galvany.Process.F43.jpg",
+        "MIM.Galvany.Process.F45.jpg",
+        "MIM.Galvany.Process.F48.jpg",
+        "MIM.Galvany.Process.F49.jpg",
+        "MIM.Galvany.Process.F52.jpg",
+        "MIM.Galvany.Process.F57.jpg",
+        "MIM.Galvany.Process.F59.jpg",
+        "MIM.Galvany.Process.F66.jpg",
+        "MIM.galvany.process.F68.jpg",
+        "MIM.Galvany.stills.F3.jpg",
+        "MIM.Galvany.UXUI.F1.jpg",
+        "MIM.Galvany.UXUI.F2.jpg",
+        "MIM.Galvany.UXUI.F3.jpg",
+        "MIM.Galvany.UXUI.F5.jpg"
+      ],
+      "videos": [
+        {
+          "file": "GALVANY_4K_MASTER_v009_h264.mp4",
+          "webm": "GALVANY_4K_MASTER_v009_av1.webm"
+        },
+        {
+          "file": "MIM.galvany.clip.04_h264.mp4",
+          "webm": "MIM.galvany.clip.04_av1.webm",
+          "poster": "MIM.galvany.clip.04.poster.jpg"
+        },
+        {
+          "file": "MIM.galvany.clip.06_h264.mp4",
+          "webm": "MIM.galvany.clip.06_av1.webm",
+          "poster": "MIM.galvany.clip.06.poster.jpg"
+        },
+        {
+          "file": "MIM.galvany.clip.07_h264.mp4",
+          "webm": "MIM.galvany.clip.07_av1.webm",
+          "poster": "MIM.galvany.clip.07.poster.jpg"
+        },
+        {
+          "file": "MIM.galvany.clip.08_h264.mp4",
+          "webm": "MIM.galvany.clip.08_av1.webm",
+          "poster": "MIM.galvany.clip.08.poster.jpg"
+        },
+        {
+          "file": "MIM.galvany.heatmap.02_h264.mp4",
+          "webm": "MIM.galvany.heatmap.02_av1.webm",
+          "poster": "MIM.galvany.heatmap.02.poster.jpg"
+        }
+      ]
+    },
+    "headers": {
+      "stills": [
+        "./MIM.rowa.website.header.poster.jpg"
+      ],
+      "videos": [
+        {
+          "file": "./MIM_Website.Header.03_h264.mp4",
+          "webm": "./MIM_Website.Header.03_av1.webm"
+        },
+        {
+          "file": "./MIM.eucerin.website.header_h264.mp4",
+          "webm": "./MIM.eucerin.website.header_av1.webm",
+          "poster": "./MIM.eucerin.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.galvany.website.header_h264.mp4",
+          "webm": "./MIM.galvany.website.header_av1.webm",
+          "poster": "./MIM.galvany.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.greenice.website.header_h264.mp4",
+          "webm": "./MIM.greenice.website.header_av1.webm",
+          "poster": "./MIM.greenice.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.hh.website.header_h264.mp4",
+          "webm": "./MIM.hh.website.header_av1.webm",
+          "poster": "./MIM.hh.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.lavita.website.header_h264.mp4",
+          "webm": "./MIM.lavita.website.header_av1.webm",
+          "poster": "./MIM.lavita.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.lition.website.header_h264.mp4",
+          "webm": "./MIM.lition.website.header_av1.webm",
+          "poster": "./MIM.lition.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.look.website.header_h264.mp4",
+          "webm": "./MIM.look.website.header_av1.webm",
+          "poster": "./MIM.look.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.mercedes.website.header_h264.mp4",
+          "webm": "./MIM.mercedes.website.header_av1.webm",
+          "poster": "./MIM.mercedes.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.microsoft.website.header_h264.mp4",
+          "webm": "./MIM.microsoft.website.header_av1.webm",
+          "poster": "./MIM.microsoft.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.paypal.website.header_h264.mp4",
+          "webm": "./MIM.paypal.website.header_av1.webm",
+          "poster": "./MIM.paypal.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.pitch.website.header_h264.mp4",
+          "webm": "./MIM.pitch.website.header_av1.webm",
+          "poster": "./MIM.pitch.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.seabob.website.header_h264.mp4",
+          "webm": "./MIM.seabob.website.header_av1.webm",
+          "poster": "./MIM.seabob.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.sheru.website.header_h264.mp4",
+          "webm": "./MIM.sheru.website.header_av1.webm",
+          "poster": "./MIM.sheru.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.weleda.website.header_h264.mp4",
+          "webm": "./MIM.weleda.website.header_av1.webm",
+          "poster": "./MIM.weleda.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.zdf.website.header_h264.mp4",
+          "webm": "./MIM.zdf.website.header_av1.webm",
+          "poster": "./MIM.zdf.website.header.poster.jpg"
+        },
+        {
+          "file": "./MIM.zeiss.website.header_h264.mp4",
+          "webm": "./MIM.zeiss.website.header_av1.webm",
+          "poster": "./MIM.zeiss.website.header.poster.jpg"
+        },
+        {
+          "file": "./rowa.hh.website.header_h264.mp4"
+        }
+      ]
+    },
+    "lavita": {
+      "stills": [],
+      "videos": [
+        {
+          "file": "MIM.lavita.30s_3x2_v037_h264_noText_h264.mp4",
+          "webm": "MIM.lavita.30s_3x2_v037_h264_noText_av1.webm",
+          "poster": "MIM.lavita.30s_3x2_v037_h264_noText.poster.jpg"
+        }
+      ]
+    },
+    "playground": {
+      "stills": [
+        "./MIM.playground.barclays.02.jpg",
+        "./MIM.playground.cz.complexity.01.jpg",
+        "./MIM.playground.lise.01.jpg",
+        "./MIM.playground.lise.02.jpg",
+        "./MIM.playground.lise.03.jpg",
+        "./MIM.playground.lise.04.jpg",
+        "./MIM.playground.lise.05.jpg",
+        "./MIM.playground.lise.06.jpg",
+        "./MIM.playground.lise.07.jpg",
+        "./MIM.playground.portraits.01.jpg",
+        "./MIM.playground.portraits.02.jpg",
+        "./MIM.playground.portraits.03.jpg",
+        "./MIM.playground.slices.01.jpg",
+        "./MIM.playground.slices.02.jpg",
+        "./MIM.playground.slitscan.02.jpg",
+        "./MIM.playground.slitscan.03.jpg",
+        "./MIM.playground.slitscan.04.jpg",
+        "./MIM.playground.slitscan.05.jpg",
+        "./MIM.playground.trident.01.jpg",
+        "./MIM.playground.trident.02.jpg.jpg",
+        "./MIM.playground.xotq.01.jpg",
+        "./MIM.playground.xotq.02.jpg"
+      ],
+      "videos": [
+        {
+          "file": "./MIM_Playground_cz_gradient_01.mp4"
+        },
+        {
+          "file": "./MIM_Playground_cz_gradient_02.mp4"
+        },
+        {
+          "file": "./Mim.CoPiAvatar.01.mp4"
+        },
+        {
+          "file": "./MIM.playground.felt.01.mp4"
+        },
+        {
+          "file": "./MIM.playground.slitscan.01.mp4",
+          "poster": "./MIM.playground.slitscan.01.jpg"
+        }
+      ]
+    },
+    "zdf": {
+      "stills": [
+        "./ZDF_Ostern_2025_BTS_F03.jpg",
+        "./ZDF_Ostern_2025_BTS_F05.jpg",
+        "./ZDF_Ostern_2025_BTS_F10.jpg",
+        "./ZDF_Ostern_2025_BTS_F12.jpg",
+        "./ZDF_Ostern_2025_BTS_F13.jpg",
+        "./ZDF_Ostern_2025_BTS_F15.jpg",
+        "./ZDF_Ostern_2025_BTS_F17.jpg",
+        "./ZDF_Ostern_2025_BTS_F19.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F01.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F02.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F03.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F04.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F05.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F06.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F07.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F08c.jpg",
+        "./ZDF_Ostern_2025_Storyboard_F09.jpg"
+      ],
+      "videos": [
+        {
+          "file": "./ZDF_Fruehling26_30sec.mp4"
+        },
+        {
+          "file": "MIM.zdf.website.30sec.2026.16by9_h264.mp4",
+          "webm": "MIM.zdf.website.30sec.2026.16by9_av1.webm",
+          "poster": "MIM.zdf.website.30sec.2026.16by9.poster.jpg"
+        },
+        {
+          "file": "MIM.zdf.website.bts.01_h264.mp4",
+          "webm": "MIM.zdf.website.bts.01_av1.webm",
+          "poster": "MIM.zdf.website.bts.01.poster.jpg"
+        },
+        {
+          "file": "MIM.zdf.website.clip.02_h264.mp4",
+          "webm": "MIM.zdf.website.clip.02_av1.webm",
+          "poster": "MIM.zdf.website.clip.02.poster.jpg"
+        },
+        {
+          "file": "MIM.zdf.website.clip.03_h264.mp4",
+          "webm": "MIM.zdf.website.clip.03_av1.webm",
+          "poster": "MIM.zdf.website.clip.03.poster.jpg"
+        },
+        {
+          "file": "MIM.zdf.website.clip.04_h264.mp4",
+          "webm": "MIM.zdf.website.clip.04_av1.webm",
+          "poster": "MIM.zdf.website.clip.04.poster.jpg"
+        },
+        {
+          "file": "MIM.zdf.website.clip.06_h264.mp4",
+          "webm": "MIM.zdf.website.clip.06_av1.webm",
+          "poster": "MIM.zdf.website.clip.06.poster.jpg"
+        }
+      ]
+    }
+  }
+}

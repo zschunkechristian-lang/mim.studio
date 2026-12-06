@@ -1,0 +1,25 @@
+{
+  "slug": "home",
+  "title": "mim.studio",
+  "description": "we turn complex ideas into visual worlds by asking why, before deciding how. born in berlin – build on two decades of craft.",
+  "sections": [
+    {
+      "id": "s00001",
+      "type": "reel",
+      "media": {
+        "kind": "video",
+        "project": "headers",
+        "file": "./MIM_Website.Header.03_h264.mp4",
+        "webm": "./MIM_Website.Header.03_av1.webm"
+      }
+    },
+    {
+      "id": "s00002",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "start",
+      "text": "we turn complex ideas\ninto visual worlds.\nasking **why**,\nbefore deciding **how**.\nborn in berlin –\nbuild on two decades of craft."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "lavita",
+  "title": "LaVita",
+  "description": "\"Health is something you only notice when it's missing.\" A narrative animation for LaVita about a family, its life stages and the billions of cells that keep us going.",
+  "sections": [
+    {
+      "id": "s0001c",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "headers",
+        "file": "./MIM.lavita.website.header_h264.mp4",
+        "webm": "./MIM.lavita.website.header_av1.webm",
+        "poster": "./MIM.lavita.website.header.poster.jpg"
+      },
+      "title": "lavita",
+      "intro": [
+        "\"Health is something you only notice when it's missing.\" But how do you communicate something so fundamental yet invisible?",
+        "When LaVita approached us, they were looking for something different than the tenth explainer. We knew immediately we wanted to move beyond the typical problem/solution framework and instead explore how LaVita serves as a companion throughout life's journey, supporting the immune system and overall wellbeing.",
+        "After weeks of collaborative ideation, we developed a narrative following our protagonist Eva and her family through different life stages, enriched by an organic visual metaphor illustrating how LaVita nourishes the billions of cells in our bodies.",
+        "During the concept phase, we crafted Eva's world and established a visual style designed to stand out in LaVita's competitive media landscape. What made this project exceptional was our client's commitment to craft and their deep understanding that details matter. This partnership allowed us to build every aspect of this world with care and intention.",
+        "Working on this project from initial concept through final delivery was a genuine pleasure for our entire team. And that dedication is evident in the finished work. Because ultimately, the craft and love we bring to animation isn't so different from health itself: ideally, you only notice when it's missing."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "s0001d",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "LaVita"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2025/26"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke",
+            "Saskia Kretzschmann"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Stephanie Baumgarte"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Ignas Blažys",
+            "Müge Bulazar",
+            "Philipp Brates",
+            "Axel Brötje",
+            "Florian Dehmel",
+            "Maryse Heilig",
+            "Adrian Huener",
+            "Ben Karrasch",
+            "Saskia Kretzschmann",
+            "Sebastian Rätsch",
+            "Leo Romanski",
+            "Tobias Sprengart",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0001e",
+      "type": "film",
+      "project": "lavita",
+      "file": "MIM.lavita.30s_3x2_v037_h264_noText_h264.mp4",
+      "webm": "MIM.lavita.30s_3x2_v037_h264_noText_av1.webm",
+      "poster": "MIM.lavita.30s_3x2_v037_h264_noText.poster.jpg"
+    },
+    {
+      "id": "s0001f",
+      "type": "statement",
+      "from": 1,
+      "to": 10,
+      "align": "start",
+      "text": "In the middle of winter, right before Christmas we sought refuge in creating a digital spring that wasn't supposed to feel digital at all."
+    },
+    {
+      "id": "s0001g",
+      "type": "statement",
+      "from": 1,
+      "to": 6,
+      "align": "start",
+      "text": "Half the fun was in reintroducing analog imperfections to our perfect digital images."
+    },
+    {
+      "id": "s0001h",
+      "type": "row",
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F12.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.03_h264.mp4",
+            "webm": "MIM.zdf.website.clip.03_av1.webm",
+            "poster": "MIM.zdf.website.clip.03.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0001i",
+      "type": "row",
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F10.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F13.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.06_h264.mp4",
+            "webm": "MIM.zdf.website.clip.06_av1.webm",
+            "poster": "MIM.zdf.website.clip.06.poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0001j",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "start",
+      "text": "The first seasonal animation was beloved by the audience, so we extended it for a second."
+    },
+    {
+      "id": "s0001k",
+      "type": "row",
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zdf",
+            "file": "./ZDF_Ostern_2025_BTS_F19.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s0001l",
+      "type": "statement",
+      "from": 1,
+      "to": 7,
+      "align": "start",
+      "text": "By keeping the structure that the audience loved the first time, we made it easy for them to reconnect."
+    }
+  ]
+}

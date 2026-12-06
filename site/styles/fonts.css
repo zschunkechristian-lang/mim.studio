@@ -1,0 +1,34 @@
+/* Only the families the site uses: PP Rader and Work Sans. */
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 200; font-display: swap; src: url("/assets/WorkSans-ExtraLight_tAtbiIas13kzRSNNW_yup.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 300; font-display: swap; src: url("/assets/WorkSans-Light_Gly5URkuegk6H4yl8e4Eo.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/WorkSans-Regular_5ki_vYwFI0Vc3LaivQOfd.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("/assets/WorkSans-Medium_tMjlv57v65RBh_1_XYGyW.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("/assets/WorkSans-SemiBold_TEG99C8iDX6gfyzMThBqn.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("/assets/WorkSans-ExtraBold_JNPVut2zfxkhHuASaXF2s.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Work Sans"; font-style: normal; font-weight: 900; font-display: swap; src: url("/assets/WorkSans-Black_gOP2VbGuiSzEdbnK2Du3N.ttf") format("truetype");
+}
+@font-face {
+  font-family: "PP Rader"; font-style: normal; font-weight: 100; font-display: swap; src: url("/assets/PPRader-Thin_PojzpLVpXPz-1y9pbLAY0.otf") format("opentype");
+}
+@font-face {
+  font-family: "PP Rader"; font-style: normal; font-weight: 300; font-display: swap; src: url("/assets/PPRader-Thin_PojzpLVpXPz-1y9pbLAY0.otf") format("opentype");
+}
+@font-face {
+  font-family: "PP Rader"; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/PPRader-Regular_gaRwRrAtJgvtPL6LHNfc2.otf") format("opentype");
+}
+@font-face {
+  font-family: "PP Rader"; font-style: normal; font-weight: 700; font-display: swap; src: url("/assets/PPRader-BoldItalic_-v8GEP14cXBkfMOkvJYDl.otf") format("opentype");
+}

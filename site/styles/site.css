@@ -485,7 +485,15 @@ b { font-weight: 700; }
 .tile[style*="--span:12"], .tile[style*="--span: 12"] { flex-direction: row; align-items: flex-end; gap: 18px; }
 .tile[style*="--span:12"] .tile__media, .tile[style*="--span: 12"] .tile__media { flex: 1 1 auto; width: auto; }
 .tile[style*="--span:12"] .tile__caption, .tile[style*="--span: 12"] .tile__caption { flex: 0 0 12.9%; margin: 0; }
-.tile:hover .tile__title { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+/* side by side, tiles share two grid rows: the images sit on one bottom line and the captions start on the next */
+@media (min-width: 992px) {
+  .tile:not([style*="--span:12"]):not([style*="--span: 12"]) { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; align-self: stretch; }
+  .tile:not([style*="--span:12"]):not([style*="--span: 12"]) .tile__media { align-self: end; }
+  .tile:not([style*="--span:12"]):not([style*="--span: 12"]) .tile__caption { align-self: start; }
+}
+/* the whole image cell grows, not the picture inside it */
+.tile__media { transition: scale 0.4s ease-out; }
+@media (hover: hover) { .tile:hover .tile__media { scale: 1.03; } }
 
 .explore { padding: 18vh var(--pad) 8vh; }
 .explore h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.6rem, 5vw, 4.5rem); line-height: 1; }

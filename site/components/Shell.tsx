@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { SiteData } from "../lib/types";
 import { ContactForm } from "./ContactForm";
-import { inline } from "./Sections";
+import { inline, linkLabel, SentScreen } from "./Sections";
 import logoSvg from "../assets/logo.svg?raw";
 
 const Svg = ({ src }: { src: string }) => <span style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: src }} />;
@@ -209,6 +209,7 @@ export function Nav({ current = "", site }: { current?: string; site?: SiteData 
 function ContactOverlay({ site, onClose }: { site: SiteData; onClose: () => void }) {
   const close = useRef<HTMLButtonElement>(null);
   const { contact } = site;
+  const [sent, setSent] = useState(false);
   useEffect(() => {
     const back = document.activeElement as HTMLElement | null;
     const behind = [...document.querySelectorAll<HTMLElement>(".content, .footer, .nav, .nav__blur, .menu")];
@@ -233,6 +234,7 @@ function ContactOverlay({ site, onClose }: { site: SiteData; onClose: () => void
         <span className="overlay__logo"><Svg src={logoSvg} /></span>
         <button ref={close} type="button" className="overlay__close" aria-label="Close" onClick={onClose} />
       </div>
+      {sent ? <SentScreen height={0} onAgain={() => setSent(false)} /> : (
       <div className="footer__grid">
         <div className="footer__col">
           <div className="footer__top">
@@ -240,11 +242,12 @@ function ContactOverlay({ site, onClose }: { site: SiteData; onClose: () => void
             <p className="footer__address">{contact.address.split("\n").map((l, i) => <span key={i}>{i ? <br /> : null}{l}</span>)}</p>
           </div>
           <div className="footer__links">
-            {contact.links.map((l) => <a key={l.href} href={l.href} target={l.href.startsWith("mailto:") ? undefined : "_blank"} rel="noreferrer">{l.label}</a>)}
+            {contact.links.map((l) => <a key={l.href} href={l.href} target={l.href.startsWith("mailto:") ? undefined : "_blank"} rel="noreferrer">{linkLabel(l.label)}</a>)}
           </div>
         </div>
-        <ContactForm />
+        <ContactForm onSent={() => setSent(true)} />
       </div>
+      )}
     </div>
   );
 }

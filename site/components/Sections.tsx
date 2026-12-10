@@ -1,4 +1,4 @@
-import { Fragment, type ComponentType, type CSSProperties, type ReactNode } from "react";
+import { Fragment, type ComponentType, type CSSProperties, type ReactNode, useEffect, useRef, useState } from "react";
 import type { Cell, Section, SiteData, Tile } from "../lib/types";
 import { MediaView } from "./Media";
 import { Player } from "./Player";
@@ -265,7 +265,7 @@ export function TileRow({ row, rowIndex = 0, site, edit }: { row: { window?: num
 
 /** Where every page ends up: the contact block with the message form. */
 /** A leading "🡢" is drawn as an icon: the glyph comes from a fallback font and sits above the text's middle. */
-function linkLabel(label: string) {
+export function linkLabel(label: string) {
   const text = label.replace(/^\u{1F862}\s*/u, "");
   if (text === label) return label;
   return (
@@ -276,14 +276,32 @@ function linkLabel(label: string) {
   );
 }
 
+/** Shown in place of the contact block once a message is sent. */
+export function SentScreen({ height, onAgain }: { height: number; onAgain: () => void }) {
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => box.current?.focus({ preventScroll: true }), []);
+  return (
+    <div className="footer__sent" ref={box} tabIndex={-1} role="status" style={{ minHeight: height }}>
+      <h2 className="footer__heading">Thank you.<br /><b>We're excited hearing from you<br />and get back to you soon.</b></h2>
+      <button type="button" onClick={onAgain}>send another message</button>
+    </div>
+  );
+}
+
 export function ContactView({ site, edit, form = true }: { site: SiteData; edit?: SiteEdit; form?: boolean }) {
   const T = edit?.Text;
   const { contact } = site;
   const set = (next: SiteData["contact"], key: string) => edit!.update({ ...site, contact: next }, `contact:${key}`);
+  // after sending, a thank-you screen takes the whole block over, at the same height so nothing below it jumps
+  const grid = useRef<HTMLDivElement>(null);
+  const [sent, setSent] = useState<number | null>(null);
   return (
     <section className="footer" id="contact">
       <div className="footer__bar" aria-hidden="true" />
-      <div className="footer__grid">
+      {sent !== null ? (
+        <SentScreen height={sent} onAgain={() => setSent(null)} />
+      ) : (
+      <div className="footer__grid" ref={grid}>
         <div className="footer__col">
           <div className="footer__top">
             {T ? (
@@ -309,8 +327,9 @@ export function ContactView({ site, edit, form = true }: { site: SiteData; edit?
             {edit?.addLink()}
           </div>
         </div>
-        {form && <ContactForm />}
+        {form && <ContactForm onSent={() => setSent(grid.current?.offsetHeight ?? 0)} />}
       </div>
+      )}
     </section>
   );
 }

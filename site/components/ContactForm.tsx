@@ -1,9 +1,9 @@
 import { useState, type FormEvent } from "react";
 
-type State = "idle" | "sending" | "sent" | "error";
+type State = "idle" | "sending" | "error";
 
 /** The message form of the contact block. Posts JSON to /api/contact (worker/public.ts), which emails the studio. */
-export function ContactForm() {
+export function ContactForm({ onSent }: { onSent: () => void }) {
   const [state, setState] = useState<State>("idle");
   const [error, setError] = useState("");
 
@@ -22,8 +22,7 @@ export function ContactForm() {
       });
       const body = (await res.json().catch(() => ({}))) as { error?: string };
       if (!res.ok) throw new Error(body.error || `HTTP ${res.status}`);
-      form.reset();
-      setState("sent");
+      onSent();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
       setState("error");
@@ -48,7 +47,7 @@ export function ContactForm() {
       <input className="form__trap" type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <div className="form__foot">
         <p className="form__status" role="status">
-          {state === "sent" ? "Thank you, your message is on its way." : state === "error" ? `${error} Please write to hi@mim.studio instead.` : ""}
+          {state === "error" ? `${error} Please write to hi@mim.studio instead.` : ""}
         </p>
         <button type="submit" disabled={state === "sending"}>{state === "sending" ? "SENDING…" : "SUBMIT"}</button>
       </div>

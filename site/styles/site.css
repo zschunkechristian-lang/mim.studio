@@ -501,6 +501,12 @@ b { font-weight: 700; }
 .footer__heading { font-family: var(--display); font-weight: 300; font-size: clamp(2.6rem, 4.5vw, 4.05rem); line-height: 1; letter-spacing: 0; max-width: 10.4em; }
 .footer__heading b { font-weight: 700; }
 .footer__address { margin-top: 64px; font-size: 18.72px; line-height: 1.2; font-weight: 300; font-style: italic; }
+/* shown in place of the contact block once a message is sent */
+.footer__sent { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; padding: 64px var(--pad); text-align: center; border-bottom: 1px solid #000; outline: none; animation: overlay-in 0.35s ease-out; }
+.footer__sent .footer__heading { max-width: none; }
+.footer__sent button { min-height: 48px; padding: 8px 24px; border: 1px solid #000; border-radius: 80px; background: transparent; color: inherit; font-family: var(--display); font-weight: 300; font-size: 25.6px; line-height: 1; transition: background-color 0.25s, color 0.25s; }
+.footer__sent button:hover, .footer__sent button:focus-visible { background: #000; color: #fff; font-weight: 400; }
+.overlay .footer__sent { flex: 1 0 auto; border-bottom: 0; }
 /* the talk panel is a full screen of its own: its headline and text are set larger than the footer's */
 .overlay .footer__heading { font-size: clamp(3rem, min(6.4vw, 11vh), 6.5rem); }
 .overlay .footer__address { font-size: clamp(20px, min(2.2vw, 3.6vh), 32px); }

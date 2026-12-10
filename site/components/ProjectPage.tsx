@@ -58,7 +58,7 @@ export function ProjectPage({ project: loaded, site: loadedSite, current }: { pr
       <div ref={root}>
       {!editing && <Cursor />}
       <div className="frame">
-        <Nav current={current} />
+        <Nav current={current} site={site} />
         <main className="content" key={project.slug}>
           {/* pages without a hero (Home, Playground) still need one h1 */}
           {!project.sections.some((s) => s.type === "hero") && <h1 className="sr-only">{project.title ?? project.slug}</h1>}

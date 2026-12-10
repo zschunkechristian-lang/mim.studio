@@ -2,6 +2,7 @@
   "explore": "explore more projects",
   "contact": {
     "heading": "Do you want to know more or have an idea that needs to be told?\n**Let's talk about it.**",
+    "overlayHeading": "Do you have a story or idea that wants to be told?\n**Let's talk about it.**",
     "address": "Based in Berlin.\nInternational Friends&Family.\nAvailable Worldwide.",
     "links": [
       {
@@ -75,10 +76,11 @@
     {
       "tiles": [
         {
+          "href": "/projects/zeiss",
           "title": [
             "zeiss"
           ],
-          "text": "Don't just present; pitch! For their launch we took this credo to heart and created a launch video that highlighted the software's features in a beautiful and compelling way.",
+          "text": "A layered glass iris that ties ZEISS technology to the human experience.",
           "span": 7,
           "media": {
             "kind": "video",
@@ -108,10 +110,11 @@
     {
       "tiles": [
         {
+          "href": "/projects/microsoft",
           "title": [
             "microsoft"
           ],
-          "text": "What if you want to tell a story but all you have is shapes? We developed this unique approach for Microsoft to talk about one of their products.",
+          "text": "Saying goodbye to Wunderlist, and making the conversation feel a little more human.",
           "span": 6,
           "media": {
             "kind": "video",
@@ -139,9 +142,11 @@
     {
       "tiles": [
         {
+          "href": "/projects/eucerin",
           "title": [
             "eucerin"
           ],
+          "text": "Between chemistry and art: digital sculptures that make Eucerin's key ingredients beautiful.",
           "span": 5,
           "media": {
             "kind": "video",
@@ -152,9 +157,11 @@
           }
         },
         {
+          "href": "/projects/mercedes",
           "title": [
             "mercedes"
           ],
+          "text": "How do you translate luxury into the digital space? In metal and glass.",
           "span": 7,
           "media": {
             "kind": "video",
@@ -182,9 +189,11 @@
           }
         },
         {
+          "href": "/projects/rowa",
           "title": [
             "rowa"
           ],
+          "text": "What could the pharmacy of the future look like? A playful, tangible answer.",
           "span": 5,
           "media": {
             "kind": "video",

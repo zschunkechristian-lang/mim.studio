@@ -76,59 +76,77 @@
       "poster": "MIM.zdf.website.30sec.2026.16by9.poster.jpg"
     },
     {
-      "id": "s0000x",
+      "id": "b847b8cb",
       "type": "statement",
       "from": 1,
-      "to": 10,
-      "align": "start",
+      "to": 12,
+      "align": "center",
       "text": "In the middle of winter, right before Christmas we sought refuge in creating a digital spring that wasn't supposed to feel digital at all."
     },
     {
-      "id": "s0000y",
-      "type": "statement",
-      "from": 1,
-      "to": 6,
-      "align": "start",
-      "text": "Half the fun was in reintroducing analog imperfections to our perfect digital images."
+      "id": "956311f1",
+      "type": "carousel",
+      "frames": [
+        "./ZDF_Ostern_2025_BTS_F09.jpg",
+        "./ZDF_Ostern_2025_BTS_F10.jpg",
+        "./ZDF_Ostern_2025_BTS_F11.jpg",
+        "./ZDF_Ostern_2025_BTS_F12.jpg",
+        "./ZDF_Ostern_2025_BTS_F13.jpg",
+        "./ZDF_Ostern_2025_BTS_F14.jpg"
+      ],
+      "project": "zdf"
     },
     {
-      "id": "s0000z",
+      "id": "ad68bf2e",
       "type": "row",
+      "ratio": 2.694,
       "cells": [
         {
           "span": 4,
+          "media": null,
+          "text": "Half the fun was in reintroducing analog imperfections to our perfect digital images."
+        },
+        {
+          "span": 8,
           "media": {
             "kind": "still",
             "project": "zdf",
             "file": "./ZDF_Ostern_2025_BTS_F12.jpg"
           }
-        },
-        {
-          "span": 8,
-          "media": {
-            "kind": "video",
-            "project": "zdf",
-            "file": "MIM.zdf.website.clip.03_h264.mp4",
-            "webm": "MIM.zdf.website.clip.03_av1.webm",
-            "poster": "MIM.zdf.website.clip.03.poster.jpg"
-          }
         }
       ]
     },
     {
-      "id": "s00010",
+      "id": "1e716801",
       "type": "row",
+      "ratio": 2.694,
       "cells": [
         {
-          "span": 3,
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.03_h264.mp4",
+            "webm": "MIM.zdf.website.clip.03_av1.webm"
+          }
+        },
+        {
+          "span": 8,
           "media": {
             "kind": "still",
             "project": "zdf",
             "file": "./ZDF_Ostern_2025_BTS_F10.jpg"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "c3ed389e",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
         {
-          "span": 3,
+          "span": 8,
           "media": {
             "kind": "still",
             "project": "zdf",
@@ -136,31 +154,31 @@
           }
         },
         {
-          "span": 6,
+          "span": 4,
           "media": {
             "kind": "video",
             "project": "zdf",
             "file": "MIM.zdf.website.clip.06_h264.mp4",
-            "webm": "MIM.zdf.website.clip.06_av1.webm",
-            "poster": "MIM.zdf.website.clip.06.poster.jpg"
+            "webm": "MIM.zdf.website.clip.06_av1.webm"
           }
         }
       ]
     },
     {
-      "id": "s00011",
+      "id": "33b10d4c",
       "type": "statement",
-      "from": 4,
+      "from": 5,
       "to": 12,
-      "align": "start",
+      "align": "end",
       "text": "The first seasonal animation was beloved by the audience, so we extended it for a second."
     },
     {
-      "id": "s00012",
+      "id": "6e0a062a",
       "type": "row",
+      "ratio": 1.778,
       "cells": [
         {
-          "span": 6,
+          "span": 12,
           "media": {
             "kind": "still",
             "project": "zdf",
@@ -170,26 +188,40 @@
       ]
     },
     {
-      "id": "s00013",
-      "type": "statement",
-      "from": 1,
-      "to": 7,
-      "align": "start",
-      "text": "By keeping the structure that the audience loved the first time, we made it easy for them to reconnect."
+      "id": "c0caf25f",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": null,
+          "text": "By keeping the structure that the audience loved the first time, we made it easy for them to reconnect."
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "./ZDF_Fruehling26_30sec.mp4"
+          }
+        }
+      ]
     },
     {
-      "id": "s00014",
-      "type": "film",
-      "project": "zdf",
-      "file": "./ZDF_Fruehling26_30sec.mp4"
-    },
-    {
-      "id": "s00015",
+      "id": "d8664046",
       "type": "statement",
       "from": 1,
       "to": 12,
-      "align": "start",
+      "align": "center",
       "text": "**process**"
+    },
+    {
+      "id": "f77ee271",
+      "type": "film",
+      "project": "zdf",
+      "file": "MIM.zdf.website.makingof.16by9_h264.mp4",
+      "webm": "MIM.zdf.website.makingof.16by9_av1.webm",
+      "poster": "MIM.zdf.website.makingof.16by9.poster.jpg"
     },
     {
       "id": "s00016",
@@ -208,17 +240,25 @@
       "project": "zdf"
     },
     {
-      "id": "s00017",
+      "id": "12a2bbab",
       "type": "row",
+      "ratio": 1.778,
       "cells": [
         {
-          "span": 6,
+          "span": 12,
           "media": {
             "kind": "still",
             "project": "zdf",
             "file": "./ZDF_Ostern_2025_BTS_F03.jpg"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "64ee6ebc",
+      "type": "row",
+      "ratio": 2.044,
+      "cells": [
         {
           "span": 6,
           "media": {
@@ -226,47 +266,47 @@
             "project": "zdf",
             "file": "./ZDF_Ostern_2025_BTS_F05.jpg"
           }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zdf",
+            "file": "MIM.zdf.website.clip.04_h264.mp4",
+            "webm": "MIM.zdf.website.clip.04_av1.webm"
+          }
         }
       ]
     },
     {
-      "id": "s00018",
+      "id": "2b284173",
+      "type": "statement",
+      "from": 1,
+      "to": 6,
+      "align": "start",
+      "text": "There is a certain kind of magic in seeing our vision come to life."
+    },
+    {
+      "id": "cb55908a",
       "type": "row",
+      "ratio": 1.778,
       "cells": [
         {
           "span": 12,
           "media": {
             "kind": "video",
             "project": "zdf",
-            "file": "MIM.zdf.website.clip.04_h264.mp4",
-            "webm": "MIM.zdf.website.clip.04_av1.webm",
-            "poster": "MIM.zdf.website.clip.04.poster.jpg"
+            "file": "MIM.zdf.website.bts.01_h264.mp4",
+            "webm": "MIM.zdf.website.bts.01_av1.webm"
           }
         }
       ]
     },
     {
-      "id": "s00019",
-      "type": "statement",
-      "from": 1,
-      "to": 8,
-      "align": "start",
-      "text": "There is a certain kind of magic in seeing our vision come to life."
-    },
-    {
-      "id": "s0001a",
+      "id": "97d14d80",
       "type": "row",
+      "ratio": 2.044,
       "cells": [
-        {
-          "span": 6,
-          "media": {
-            "kind": "video",
-            "project": "zdf",
-            "file": "MIM.zdf.website.bts.01_h264.mp4",
-            "webm": "MIM.zdf.website.bts.01_av1.webm",
-            "poster": "MIM.zdf.website.bts.01.poster.jpg"
-          }
-        },
         {
           "span": 6,
           "media": {
@@ -274,25 +314,25 @@
             "project": "zdf",
             "file": "./ZDF_Ostern_2025_BTS_F15.jpg"
           }
-        }
-      ]
-    },
-    {
-      "id": "s0001b",
-      "type": "row",
-      "cells": [
+        },
         {
           "span": 6,
           "media": {
             "kind": "video",
             "project": "zdf",
             "file": "MIM.zdf.website.clip.02_h264.mp4",
-            "webm": "MIM.zdf.website.clip.02_av1.webm",
-            "poster": "MIM.zdf.website.clip.02.poster.jpg"
+            "webm": "MIM.zdf.website.clip.02_av1.webm"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "1d7b832f",
+      "type": "row",
+      "ratio": 1.778,
+      "cells": [
         {
-          "span": 6,
+          "span": 12,
           "media": {
             "kind": "still",
             "project": "zdf",

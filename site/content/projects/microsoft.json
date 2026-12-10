@@ -1,0 +1,263 @@
+{
+  "slug": "microsoft",
+  "title": "Microsoft – Change",
+  "description": "How Microsoft said goodbye to Wunderlist and welcomed its users to Microsoft To Do, making the farewell feel human.",
+  "sections": [
+    {
+      "id": "b69ea1ff",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "microsoft",
+        "file": "microsoft_header_h264.mp4",
+        "webm": "microsoft_header_av1.webm",
+        "poster": "microsoft_header_poster.jpg",
+        "alt": "Animated geometric shapes saying goodbye to Wunderlist for Microsoft To Do"
+      },
+      "title": "microsoft",
+      "intro": [
+        "Saying goodbye is never easy. We helped Microsoft make that conversation feel a little more human.",
+        "When Microsoft decided to discontinue Wunderlist and focus on Microsoft To Do, it wasn't simply the end of another app. Over the years Wunderlist had become part of people's everyday lives. They planned their days with it, shared lists with their families and used it to achieve things they had wanted to do for years.",
+        "We took that attachment seriously. Instead of only explaining what was changing, we wanted to acknowledge what people were leaving behind and show that change also creates new possibilities.",
+        "We told the story through a family facing changes of their own, and reduced the world and its characters to simple geometric shapes, building on a visual language from an earlier collaboration. The abstraction let us approach a personal subject without becoming sentimental. The characters could be anyone.",
+        "What started as a difficult product announcement became a story about letting go of what we know and finding something new on the other side."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "064e6c16",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "Microsoft"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2019"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Timo Seegräber"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Ignas Blažys",
+            "Philipp Brates",
+            "Matteo Forghieri",
+            "Saskia Kretzschmann",
+            "David Weidemann",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad6276e3",
+      "type": "film",
+      "project": "microsoft",
+      "file": "microsoft_master_h264.mp4",
+      "webm": "microsoft_master_av1.webm",
+      "poster": "microsoft_master_poster.jpg"
+    },
+    {
+      "id": "7d7f2101",
+      "type": "row",
+      "ratio": 1.74,
+      "cells": [
+        {
+          "span": 5,
+          "media": null,
+          "text": "Using only geometric shapes pushed us to find visual metaphors for the characters' emotions."
+        },
+        {
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "microsoft",
+            "file": "microsoft_clip_01_h264.mp4",
+            "webm": "microsoft_clip_01_av1.webm",
+            "poster": "microsoft_clip_01_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a018f671",
+      "type": "row",
+      "ratio": 2.042,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "microsoft",
+            "file": "microsoft_clip_13_h264.mp4",
+            "webm": "microsoft_clip_13_av1.webm",
+            "poster": "microsoft_clip_13_poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "microsoft",
+            "file": "microsoft_clip_11_h264.mp4",
+            "webm": "microsoft_clip_11_av1.webm",
+            "poster": "microsoft_clip_11_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8185bc90",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "We built this animation on an earlier collaboration where we told charming stories from the user's perspective."
+    },
+    {
+      "id": "9ef571a1",
+      "type": "film",
+      "project": "microsoft",
+      "file": "microsoft_clip_10_h264.mp4",
+      "webm": "microsoft_clip_10_av1.webm",
+      "poster": "microsoft_clip_10_poster.jpg"
+    },
+    {
+      "id": "83f095f6",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "center",
+      "text": "**process**"
+    },
+    {
+      "id": "8cfc3b61",
+      "type": "row",
+      "ratio": 1.778,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "microsoft",
+            "file": "microsoft_clip_09_h264.mp4",
+            "webm": "microsoft_clip_09_av1.webm",
+            "poster": "microsoft_clip_09_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a5046595",
+      "type": "row",
+      "ratio": 2.019,
+      "cells": [
+        {
+          "span": 5,
+          "media": null,
+          "text": "We derived the visual language of both animations from the simple shapes that make up every modern UI.\n\nDepth and tangible materials added visual interest and gave us more ways to tell the story."
+        },
+        {
+          "span": 7,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_04.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3c489e3d",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_22.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_03.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "68bf8e9d",
+      "type": "row",
+      "ratio": 2.354,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_10.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55a73a7e",
+      "type": "row",
+      "ratio": 3.477,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_01.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_08.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3ad78c95",
+      "type": "row",
+      "ratio": 1.539,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "microsoft",
+            "file": "microsoft_frame_02.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

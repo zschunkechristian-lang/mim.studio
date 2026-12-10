@@ -1,0 +1,293 @@
+{
+  "slug": "rowa",
+  "title": "rowa – Pharmacy of the future",
+  "description": "A playful, tangible world of visual metaphors for Rowa's pan-European campaign on the pharmacy of the future.",
+  "sections": [
+    {
+      "id": "f8386606",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "rowa",
+        "file": "rowa_clip_05_h264.mp4",
+        "webm": "rowa_clip_05_av1.webm",
+        "poster": "rowa_clip_05_poster.jpg",
+        "alt": "Playful animated pharmacy scene from the Rowa campaign"
+      },
+      "title": "rowa",
+      "intro": [
+        "Rowa asked what the pharmacy of the future could look like.",
+        "We answered with a playful, tangible world full of visual metaphors and small stories, where two characters take you on a trip through future pharmacies and solutions for modern customers.",
+        "This unusual approach for the pharmaceutical world drew eyes and raised awareness for Rowa's pan-European campaign."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "4eacb430",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "ROWA"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2021"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Jan Birkenbach"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Ignas Blazys",
+            "Philipp Brates",
+            "Vanessa Foermer",
+            "Julia Kobel",
+            "Marc Pantenburg",
+            "Florian Panzer",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e6b2c2f",
+      "type": "film",
+      "project": "rowa",
+      "file": "rowa_master_h264.mp4"
+    },
+    {
+      "id": "8edeb6cb",
+      "type": "statement",
+      "from": 2,
+      "to": 11,
+      "align": "center",
+      "text": "We set out to create an ownable look for Rowa, one that would let them stand out against their competitors."
+    },
+    {
+      "id": "ec2ebd9f",
+      "type": "carousel",
+      "frames": [
+        "rowa_frame_07.jpg",
+        "rowa_frame_08.jpg",
+        "rowa_frame_09.jpg",
+        "rowa_frame_10.jpg",
+        "rowa_frame_12.jpg",
+        "rowa_frame_13.jpg",
+        "rowa_frame_11.jpg"
+      ],
+      "project": "rowa"
+    },
+    {
+      "id": "cab8a899",
+      "type": "row",
+      "ratio": 1.713,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_30.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "11e612a7",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "center",
+      "text": "**process**"
+    },
+    {
+      "id": "94485053",
+      "type": "row",
+      "ratio": 1.778,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "rowa",
+            "file": "rowa_clip_09_h264.mp4",
+            "webm": "rowa_clip_09_av1.webm",
+            "poster": "rowa_clip_09_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "38690298",
+      "type": "row",
+      "ratio": 2.403,
+      "cells": [
+        {
+          "span": 6,
+          "media": null,
+          "text": "Two characters lead the viewer through the idea of a future pharmacy and highlight the human interaction pharmacies are built on."
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "video",
+            "project": "rowa",
+            "file": "rowa_clip_03_h264.mp4",
+            "webm": "rowa_clip_03_av1.webm",
+            "poster": "rowa_clip_03_poster.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "video",
+            "project": "rowa",
+            "file": "rowa_clip_02_h264.mp4",
+            "webm": "rowa_clip_02_av1.webm",
+            "poster": "rowa_clip_02_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc3c7f3d",
+      "type": "row",
+      "ratio": 3.093,
+      "cells": [
+        {
+          "span": 7,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_02.jpg"
+          }
+        },
+        {
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "rowa",
+            "file": "rowa_clip_08_h264.mp4",
+            "webm": "rowa_clip_08_av1.webm",
+            "poster": "rowa_clip_08_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44fc516d",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_14.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1fbc43dd",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "We took inspiration from classical illustration and its faux perspectives. In 3D that meant distorting every object to compose each scene."
+    },
+    {
+      "id": "271e46bb",
+      "type": "row",
+      "ratio": 3.093,
+      "cells": [
+        {
+          "span": 5,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_17.jpg"
+          }
+        },
+        {
+          "span": 7,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_05.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ff722732",
+      "type": "row",
+      "ratio": 3.022,
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_40.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_41.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_42.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_43.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d49475e8",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "rowa",
+            "file": "rowa_frame_01.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

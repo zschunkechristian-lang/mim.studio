@@ -1,0 +1,295 @@
+{
+  "slug": "zeiss",
+  "title": "ZEISS – Smile",
+  "description": "A ZEISS brand concept turned into a layered glass iris, for markets around the world. A project about focus, literally and creatively.",
+  "sections": [
+    {
+      "id": "89c75d58",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "zeiss",
+        "file": "zeiss_header_h264.mp4",
+        "webm": "zeiss_header_av1.webm",
+        "poster": "zeiss_header_poster.jpg",
+        "alt": "Layered glass sheets forming a genome-like structure for the ZEISS brand"
+      },
+      "title": "zeiss",
+      "intro": [
+        "Beauty is deeply personal, yet there is something about it that brings us together. This project was about focus, literally and creatively.",
+        "ZEISS was rolling out a new brand concept: a genome formed from layered sheets of glass, applied across its global markets, including medical eye applications in South Korea.",
+        "We brought together creative and technical specialists to translate the genome shapes into a layered iris, a temporal sculpture that fuses precision, focus and beauty."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "93cad668",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "ZEISS"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2023"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Jan Birkenbach",
+            "Markus Trautmann",
+            "David Adam"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Christian Zschunke",
+            "Gui Todorov",
+            "Norman Struwe",
+            "Philipp Brates",
+            "Roman Hinkel",
+            "Simon Fiedler"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e58e7dd",
+      "type": "carousel",
+      "frames": [
+        "zeiss_frame_16.jpg",
+        "zeiss_frame_13.jpg",
+        "zeiss_frame_15.jpg",
+        "zeiss_frame_28.jpg"
+      ],
+      "project": "zeiss"
+    },
+    {
+      "id": "98731d28",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "We tested dozens of versions before landing on the final look. Some were too busy. Some felt cold. Finding the balance took instinct, feedback and a lot of deleting."
+    },
+    {
+      "id": "33cc01d2",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "zeiss",
+            "file": "zeiss_frame_17.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "zeiss",
+            "file": "zeiss_frame_14.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44d6028e",
+      "type": "statement",
+      "from": 1,
+      "to": 8,
+      "align": "start",
+      "text": "We played with shapes, motion and light, testing how far we could push the look without breaking it."
+    },
+    {
+      "id": "a014c186",
+      "type": "row",
+      "ratio": 3.631,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_03_h264.mp4",
+            "webm": "zeiss_clip_03_av1.webm",
+            "poster": "zeiss_clip_03_poster.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_02_h264.mp4",
+            "webm": "zeiss_clip_02_av1.webm",
+            "poster": "zeiss_clip_02_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "22b8118f",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "The iris came out of that process: a clean, striking way to tie ZEISS technology to the human experience."
+    },
+    {
+      "id": "2210c51d",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "center",
+      "text": "**process**"
+    },
+    {
+      "id": "0bd0f324",
+      "type": "row",
+      "ratio": 1.778,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_09_h264.mp4",
+            "webm": "zeiss_clip_09_av1.webm",
+            "poster": "zeiss_clip_09_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44573e90",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "We shot a real human eye for the zoom-out to give the spot some needed warmth."
+    },
+    {
+      "id": "4c497a57",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "zeiss",
+            "file": "zeiss_frame_28.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_08_h264.mp4",
+            "webm": "zeiss_clip_08_av1.webm",
+            "poster": "zeiss_clip_08_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6753bc67",
+      "type": "row",
+      "ratio": 3.631,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "zeiss",
+            "file": "zeiss_frame_27.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_06_h264.mp4",
+            "webm": "zeiss_clip_06_av1.webm",
+            "poster": "zeiss_clip_06_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a1fad49",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "We used a procedural setup for the layered iris to avoid lengthy simulations and iterate faster."
+    },
+    {
+      "id": "a5df2bf8",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_05_h264.mp4",
+            "webm": "zeiss_clip_05_av1.webm",
+            "poster": "zeiss_clip_05_poster.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "zeiss",
+            "file": "zeiss_frame_26.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7d90e3a",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "zeiss",
+            "file": "zeiss_clip_07_h264.mp4",
+            "webm": "zeiss_clip_07_av1.webm",
+            "poster": "zeiss_clip_07_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "973d3331",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "In the end we created a sharp, focused design that expands the brand's vision while staying true to its core."
+    }
+  ]
+}

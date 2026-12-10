@@ -9,8 +9,9 @@
       "media": {
         "kind": "video",
         "project": "headers",
-        "file": "./MIM_Website.Header.03_h264.mp4",
-        "webm": "./MIM_Website.Header.03_av1.webm"
+        "file": "./MIM_Website.Header.02_h264.mp4",
+        "webm": "./MIM_Website.Header.02_av1.webm",
+        "poster": "./MIM_Website.Header.02.poster.jpg"
       }
     },
     {
@@ -19,7 +20,7 @@
       "from": 1,
       "to": 12,
       "align": "start",
-      "text": "we turn complex ideas\ninto visual worlds.\nasking **why**,\nbefore deciding **how**.\nborn in berlin –\nbuild on two decades of craft."
+      "text": "we turn complex ideas into visual worlds.\nasking **why**, before deciding **how**. born in berlin –\nbuild on two decades of craft."
     }
   ]
 }

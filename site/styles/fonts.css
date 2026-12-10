@@ -30,5 +30,5 @@
   font-family: "PP Rader"; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/PPRader-Regular_gaRwRrAtJgvtPL6LHNfc2.otf") format("opentype");
 }
 @font-face {
-  font-family: "PP Rader"; font-style: normal; font-weight: 700; font-display: swap; src: url("/assets/PPRader-BoldItalic_-v8GEP14cXBkfMOkvJYDl.otf") format("opentype");
+  font-family: "PP Rader"; font-style: italic; font-weight: 700; font-display: swap; src: url("/assets/PPRader-BoldItalic_-v8GEP14cXBkfMOkvJYDl.otf") format("opentype");
 }

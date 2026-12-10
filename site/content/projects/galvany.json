@@ -72,7 +72,22 @@
       "poster": "./stills/MIM.Galvany.stills.F3.jpg"
     },
     {
-      "id": "s0000g",
+      "id": "2729d6a6",
+      "type": "carousel",
+      "frames": [
+        "MIM.Galvany.stills.F9.jpg",
+        "MIM.Galvany.stills.F1.jpg",
+        "MIM.Galvany.stills.F2.jpg",
+        "MIM.Galvany.stills.F3.jpg",
+        "MIM.Galvany.stills.F4.jpg",
+        "MIM.Galvany.stills.F5.jpg",
+        "MIM.Galvany.stills.F7.jpg",
+        "MIM.Galvany.stills.F8.jpg"
+      ],
+      "project": "galvany"
+    },
+    {
+      "id": "59e803f5",
       "type": "statement",
       "from": 1,
       "to": 10,
@@ -80,29 +95,83 @@
       "text": "We developed a sophisticated visual language for the brand that hinged on bold contrast and a subtle blend of physical materials."
     },
     {
-      "id": "s0000h",
-      "type": "carousel",
-      "frames": [
-        "MIM.Galvany.Process.F10.jpg",
-        "MIM.Galvany.Process.F28.jpg",
-        "MIM.Galvany.Process.F43.jpg",
-        "MIM.Galvany.Process.F52.jpg",
-        "MIM.Galvany.Process.F45.jpg",
-        "MIM.Galvany.Process.F49.jpg"
-      ],
-      "project": "galvany"
-    },
-    {
-      "id": "s0000i",
-      "type": "statement",
-      "from": 1,
-      "to": 6,
-      "align": "start",
-      "text": "We leaned heavily into the visual language of architectural illustrations and combined it with a sense of modern technology."
-    },
-    {
-      "id": "s0000j",
+      "id": "cd3f880f",
       "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F10.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F28.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b020aca2",
+      "type": "row",
+      "ratio": 5.579,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F43.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F52.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F45.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a24e803",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 4,
+          "media": null,
+          "text": "We leaned heavily into the visual language of architectural illustrations and combined it with a sense of modern technology."
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "galvany",
+            "file": "MIM.Galvany.Process.F49.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1d6a165",
+      "type": "row",
+      "ratio": 2.044,
       "cells": [
         {
           "span": 6,
@@ -110,8 +179,7 @@
             "kind": "video",
             "project": "galvany",
             "file": "MIM.galvany.heatmap.02_h264.mp4",
-            "webm": "MIM.galvany.heatmap.02_av1.webm",
-            "poster": "MIM.galvany.heatmap.02.poster.jpg"
+            "webm": "MIM.galvany.heatmap.02_av1.webm"
           }
         },
         {
@@ -120,23 +188,23 @@
             "kind": "video",
             "project": "galvany",
             "file": "MIM.galvany.clip.04_h264.mp4",
-            "webm": "MIM.galvany.clip.04_av1.webm",
-            "poster": "MIM.galvany.clip.04.poster.jpg"
+            "webm": "MIM.galvany.clip.04_av1.webm"
           }
         }
       ]
     },
     {
-      "id": "s0000k",
+      "id": "eabbc6c2",
       "type": "statement",
-      "from": 4,
+      "from": 5,
       "to": 12,
-      "align": "start",
-      "text": "Afterwards we applied these visual principles to Galvany's app, achieving a consistent brand impression for their users."
+      "align": "end",
+      "text": "Afterwards we applied these visual principles to Galvany’s app, achieving a consistent brand impression for their users."
     },
     {
-      "id": "s0000l",
+      "id": "24d9faeb",
       "type": "row",
+      "ratio": 1.537,
       "cells": [
         {
           "span": 3,
@@ -173,61 +241,65 @@
       ]
     },
     {
-      "id": "s0000m",
+      "id": "c7893499",
       "type": "statement",
       "from": 1,
       "to": 12,
-      "align": "start",
+      "align": "center",
       "text": "**process**"
     },
     {
-      "id": "s0000n",
-      "type": "statement",
-      "from": 1,
-      "to": 6,
-      "align": "start",
-      "text": "We based our explorative process on our initial vision for Galvany.\n\nTheir enthusiasm for creative freedom led to many visual discoveries along the project."
-    },
-    {
-      "id": "s0000o",
+      "id": "05a51a45",
       "type": "row",
+      "ratio": 1.537,
       "cells": [
         {
-          "span": 6,
+          "span": 4,
+          "media": null,
+          "text": "We based our explorative process on our initial vision for Galvany.\n\nTheir enthusiasm for creative freedom led to many visual discoveries along the project."
+        },
+        {
+          "span": 8,
           "media": {
             "kind": "video",
             "project": "galvany",
             "file": "MIM.galvany.clip.06_h264.mp4",
-            "webm": "MIM.galvany.clip.06_av1.webm",
-            "poster": "MIM.galvany.clip.06.poster.jpg"
-          }
-        },
-        {
-          "span": 6,
-          "media": {
-            "kind": "still",
-            "project": "galvany",
-            "file": "MIM.Galvany.Process.F19.jpg"
+            "webm": "MIM.galvany.clip.06_av1.webm"
           }
         }
       ]
     },
     {
-      "id": "s0000p",
+      "id": "11673428",
       "type": "row",
+      "ratio": 1.537,
       "cells": [
         {
           "span": 4,
           "media": {
-            "kind": "video",
+            "kind": "still",
             "project": "galvany",
-            "file": "MIM.galvany.clip.08_h264.mp4",
-            "webm": "MIM.galvany.clip.08_av1.webm",
-            "poster": "MIM.galvany.clip.08.poster.jpg"
+            "file": "MIM.Galvany.Process.F19.jpg"
           }
         },
         {
-          "span": 4,
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "galvany",
+            "file": "MIM.galvany.clip.08_h264.mp4",
+            "webm": "MIM.galvany.clip.08_av1.webm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a4d3bfd0",
+      "type": "row",
+      "ratio": 2.044,
+      "cells": [
+        {
+          "span": 6,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -235,23 +307,23 @@
           }
         },
         {
-          "span": 4,
+          "span": 6,
           "media": {
             "kind": "video",
             "project": "galvany",
             "file": "MIM.galvany.clip.07_h264.mp4",
-            "webm": "MIM.galvany.clip.07_av1.webm",
-            "poster": "MIM.galvany.clip.07.poster.jpg"
+            "webm": "MIM.galvany.clip.07_av1.webm"
           }
         }
       ]
     },
     {
-      "id": "s0000q",
+      "id": "0cd4848d",
       "type": "row",
+      "ratio": 2.694,
       "cells": [
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -259,15 +331,22 @@
           }
         },
         {
-          "span": 3,
+          "span": 8,
           "media": {
             "kind": "still",
             "project": "galvany",
             "file": "MIM.Galvany.Process.F32.jpg"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "35e5fb6c",
+      "type": "row",
+      "ratio": 3.639,
+      "cells": [
         {
-          "span": 3,
+          "span": 6,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -275,7 +354,7 @@
           }
         },
         {
-          "span": 3,
+          "span": 6,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -285,11 +364,12 @@
       ]
     },
     {
-      "id": "s0000r",
+      "id": "06d1fba5",
       "type": "row",
+      "ratio": 3.639,
       "cells": [
         {
-          "span": 3,
+          "span": 6,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -297,15 +377,22 @@
           }
         },
         {
-          "span": 3,
+          "span": 6,
           "media": {
             "kind": "still",
             "project": "galvany",
             "file": "MIM.Galvany.Process.F34.jpg"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "ee3bc713",
+      "type": "row",
+      "ratio": 5.579,
+      "cells": [
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -313,29 +400,30 @@
           }
         },
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
             "file": "MIM.Galvany.Process.F28.jpg"
           }
-        }
-      ]
-    },
-    {
-      "id": "s0000s",
-      "type": "row",
-      "cells": [
+        },
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
             "file": "MIM.Galvany.Process.F29.jpg"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "6247b96e",
+      "type": "row",
+      "ratio": 5.579,
+      "cells": [
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -343,7 +431,7 @@
           }
         },
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -351,7 +439,7 @@
           }
         },
         {
-          "span": 3,
+          "span": 4,
           "media": {
             "kind": "still",
             "project": "galvany",
@@ -361,8 +449,9 @@
       ]
     },
     {
-      "id": "s0000t",
+      "id": "ede9125a",
       "type": "row",
+      "ratio": 1.778,
       "cells": [
         {
           "span": 12,

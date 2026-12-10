@@ -1,0 +1,406 @@
+{
+  "slug": "eucerin",
+  "title": "EUCERIN – Mode of action",
+  "description": "Digital sculptures that visualize Eucerin's key ingredients and move the brand closer to beauty while honoring its scientific roots.",
+  "sections": [
+    {
+      "id": "90cf1b31",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "eucerin",
+        "file": "eucerin_header_h264.mp4",
+        "webm": "eucerin_header_av1.webm",
+        "poster": "eucerin_header_poster.jpg",
+        "alt": "Animated digital sculpture visualizing a Eucerin skincare ingredient"
+      },
+      "title": "eucerin",
+      "intro": [
+        "We explored the space between chemistry and art to elevate Eucerin's brand imagery.",
+        "Eucerin wanted a new visual language for the mode of action of its latest product lineup. The brand was perceived as firmly medical, so we used digital art to move it closer to a beauty product while still honoring its scientific background.",
+        "Our artists created digital sculptures that show the main active ingredients in a new, aesthetic way. We iterated over different ideas together and kept the ones that served that goal best.",
+        "The result was not just a set of campaign assets but a new way of positioning the brand."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "1554c591",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "EUCERIN"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2024"
+          ]
+        },
+        {
+          "label": "Creative Direction",
+          "value": [
+            "Christian Zschunke",
+            "Guilherme Todorov"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "Markus Trautmann"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Philipp Brates",
+            "Anne Dolkemeyer",
+            "Guilherme Todorov",
+            "Leon Novak",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0eae2ab",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_70.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_107.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3c0e0df2",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_127.jpg"
+          },
+          "position": "80% 42%"
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_08_h264.mp4",
+            "webm": "eucerin_clip_08_av1.webm",
+            "poster": "eucerin_clip_08_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "24937a36",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "We set up a discovery-led process that let us experiment and find unique visual approaches to push the brand."
+    },
+    {
+      "id": "28484986",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_11.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "59aa7a19",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_50.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1dd3dd2d",
+      "type": "carousel",
+      "frames": [
+        "eucerin_frame_25.jpg",
+        "eucerin_frame_18.jpg",
+        "eucerin_frame_09.jpg",
+        "eucerin_frame_22.jpg",
+        "eucerin_frame_47.jpg",
+        "eucerin_frame_65.jpg"
+      ],
+      "project": "eucerin"
+    },
+    {
+      "id": "8a585b0d",
+      "type": "row",
+      "ratio": 3.132,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_99.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_97.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_102.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "99e13dbd",
+      "type": "row",
+      "ratio": 1.74,
+      "cells": [
+        {
+          "span": 7,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_52.jpg"
+          }
+        },
+        {
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_04_h264.mp4",
+            "webm": "eucerin_clip_04_av1.webm",
+            "poster": "eucerin_clip_04_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "93b90063",
+      "type": "row",
+      "ratio": 1.74,
+      "cells": [
+        {
+          "span": 5,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_06_h264.mp4",
+            "webm": "eucerin_clip_06_av1.webm",
+            "poster": "eucerin_clip_06_poster.jpg"
+          }
+        },
+        {
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_07_h264.mp4",
+            "webm": "eucerin_clip_07_av1.webm",
+            "poster": "eucerin_clip_07_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "705d919a",
+      "type": "statement",
+      "from": 1,
+      "to": 8,
+      "align": "start",
+      "text": "Our goal was to move away from a medical appearance while keeping the scientific foundation."
+    },
+    {
+      "id": "6978f72e",
+      "type": "row",
+      "ratio": 4.272,
+      "cells": [
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_85.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_66.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_100.jpg"
+          }
+        },
+        {
+          "span": 3,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_164.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3e20b906",
+      "type": "row",
+      "ratio": 1.74,
+      "cells": [
+        {
+          "span": 5,
+          "media": {
+            "kind": "still",
+            "project": "eucerin",
+            "file": "eucerin_frame_78.jpg"
+          }
+        },
+        {
+          "span": 7,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_11_h264.mp4",
+            "webm": "eucerin_clip_11_av1.webm",
+            "poster": "eucerin_clip_11_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3c43e6a",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "The results proved valuable, so we extended the collaboration to more of the product lineup."
+    },
+    {
+      "id": "767d5b3a",
+      "type": "carousel",
+      "frames": [
+        "eucerin_frame_141.jpg",
+        "eucerin_frame_124.jpg",
+        "eucerin_frame_125.jpg",
+        "eucerin_frame_159.jpg",
+        "eucerin_frame_44.jpg",
+        "eucerin_frame_36.jpg"
+      ],
+      "project": "eucerin"
+    },
+    {
+      "id": "64c84de1",
+      "type": "row",
+      "ratio": 5.569,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_15_h264.mp4",
+            "webm": "eucerin_clip_15_av1.webm",
+            "poster": "eucerin_clip_15_poster.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_16_h264.mp4",
+            "webm": "eucerin_clip_16_av1.webm",
+            "poster": "eucerin_clip_16_poster.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_18_h264.mp4",
+            "webm": "eucerin_clip_18_av1.webm",
+            "poster": "eucerin_clip_18_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "06e92cc8",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "eucerin",
+            "file": "eucerin_clip_20_h264.mp4",
+            "webm": "eucerin_clip_20_av1.webm",
+            "poster": "eucerin_clip_20_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "83b31ae6",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "In the end we gave Eucerin a new perspective on how a scientifically rooted mode of action can also communicate beauty."
+    }
+  ]
+}

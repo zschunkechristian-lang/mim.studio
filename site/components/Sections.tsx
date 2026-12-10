@@ -1,4 +1,4 @@
-import type { ComponentType, CSSProperties, ReactNode } from "react";
+import { Fragment, type ComponentType, type CSSProperties, type ReactNode } from "react";
 import type { Cell, Section, SiteData, Tile } from "../lib/types";
 import { MediaView } from "./Media";
 import { Player } from "./Player";
@@ -65,7 +65,7 @@ function CellView({ cell, hover, children, onText, Text: T }: { cell: Cell; hove
     return (
       <div className="cell cell--text" style={style}>
         <div className="cell__text" data-reveal={T ? undefined : "text"}>
-          {T && onText ? <T as="p" value={cell.text} format="rich" multiline placeholder="Text" onChange={onText} /> : <p>{inline(cell.text)}</p>}
+          {T && onText ? <T as="p" value={cell.text} format="rich" multiline placeholder="Text" onChange={onText} /> : cell.text.split("\n\n").map((p, i) => <p key={i}>{inline(p)}</p>)}
         </div>
         {children}
       </div>
@@ -150,7 +150,7 @@ export function SectionView({ section, edit, slug }: { section: Section; edit?: 
                   ) : (
                     <>
                       <dt>{it.label}</dt>
-                      <dd>{it.value.map((v, j) => <span key={j}>{j ? <>, </> : null}{v}</span>)}</dd>
+                      <dd>{it.value.map((v, j) => <Fragment key={j}>{j ? " " : ""}<span>{v}{j < it.value.length - 1 ? "," : ""}</span></Fragment>)}</dd>
                     </>
                   )}
                 </div>
@@ -177,7 +177,7 @@ export function SectionView({ section, edit, slug }: { section: Section; edit?: 
       return <Carousel project={section.project ?? slug} frames={section.frames} />;
     case "row":
       return (
-        <div className={`row ${section.compact ? "row--compact" : ""}`} data-reveal="cells">
+        <div className={`row ${section.compact ? "row--compact" : ""} ${section.ratio ? "row--ratio" : ""}`} style={section.ratio ? vars({ "--ratio": section.ratio }) : undefined} data-reveal="cells">
           <div className="row__grid">
             {section.cells.map((c, i) => (
               <CellView
@@ -264,12 +264,25 @@ export function TileRow({ row, rowIndex = 0, site, edit }: { row: { window?: num
 }
 
 /** Where every page ends up: the contact block with the message form. */
+/** A leading "🡢" is drawn as an icon: the glyph comes from a fallback font and sits above the text's middle. */
+function linkLabel(label: string) {
+  const text = label.replace(/^\u{1F862}\s*/u, "");
+  if (text === label) return label;
+  return (
+    <>
+      <svg className="footer__arrow" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h13M9 1l4 4-4 4" /></svg>
+      <span>{text}</span>
+    </>
+  );
+}
+
 export function ContactView({ site, edit, form = true }: { site: SiteData; edit?: SiteEdit; form?: boolean }) {
   const T = edit?.Text;
   const { contact } = site;
   const set = (next: SiteData["contact"], key: string) => edit!.update({ ...site, contact: next }, `contact:${key}`);
   return (
     <section className="footer" id="contact">
+      <div className="footer__bar" aria-hidden="true" />
       <div className="footer__grid">
         <div className="footer__col">
           <div className="footer__top">
@@ -291,7 +304,7 @@ export function ContactView({ site, edit, form = true }: { site: SiteData; edit?
                   <T as="span" value={l.label} format="plain" placeholder="Link text" onChange={(v) => set({ ...contact, links: contact.links.map((x, j) => (j === i ? { ...x, label: v } : x)) }, `ll${i}`)} />
                   {edit!.link(i)}
                 </a>
-              ) : <a key={l.href} href={l.href} target={l.href.startsWith("mailto:") ? undefined : "_blank"} rel="noreferrer">{l.label}</a>,
+              ) : <a key={l.href} href={l.href} target={l.href.startsWith("mailto:") ? undefined : "_blank"} rel="noreferrer">{linkLabel(l.label)}</a>,
             )}
             {edit?.addLink()}
           </div>

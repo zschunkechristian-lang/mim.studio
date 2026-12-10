@@ -50,7 +50,7 @@ export const sectionSchema = z.discriminatedUnion("type", [
     text: z.string(),
   }).refine((s) => s.to >= s.from, "to must not be before from"),
   z.strictObject({ id, type: z.literal("carousel"), frames: z.array(frameSchema), project: z.string().optional() }),
-  z.strictObject({ id, type: z.literal("row"), window: z.number().int().optional(), /** short rows (a contact-sheet look, e.g. Play) */ compact: z.literal(true).optional(), cells: z.array(cellSchema).min(1) }),
+  z.strictObject({ id, type: z.literal("row"), window: z.number().int().optional(), /** short rows (a contact-sheet look, e.g. Play) */ compact: z.literal(true).optional(), /** width / height of the row on desktop; default is the shared row height */ ratio: z.number().positive().optional(), cells: z.array(cellSchema).min(1) }),
   // full-viewport clip without text (home page reel)
   z.strictObject({ id, type: z.literal("reel"), media: mediaSchema.nullable() }),
   z.strictObject({ id, type: z.literal("feature"), title: z.string(), media: mediaSchema.nullable() }),
@@ -85,6 +85,8 @@ export const siteSchema = z.strictObject({
   contact: z.strictObject({
     /** The question above the address. `**bold**` works. */
     heading: z.string(),
+    /** The question in the full-screen panel behind "talk". Falls back to `heading`. */
+    overlayHeading: z.string().optional(),
     /** Address lines, separated by line breaks. */
     address: z.string(),
     links: z.array(z.strictObject({ href: z.string(), label: z.string() })),

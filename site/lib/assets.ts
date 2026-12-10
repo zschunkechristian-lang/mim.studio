@@ -14,12 +14,19 @@ export const CDN = "https://assets.mim.studio/website";
 export const FLAT_FOLDERS = ["headers", "playground"];
 export const folderOf = (project: string) => (FLAT_FOLDERS.includes(project) ? project : `projects/${project}`);
 
+/** Project folders whose media lives in the colourful.pictures bucket: shared with that site, not copied here.
+ *  The editor's media picker only lists mim's own bucket, so these are not offered there. */
+export const SHARED_CDN = "https://assets.colourful.pictures/website";
+export const SHARED_FOLDERS = ["eucerin", "zeiss", "mercedes02", "microsoft", "rowa"];
+/** mim has its own "lavita" folder, so the shared one goes by another name. */
+export const SHARED_ALIASES: Record<string, string> = { "cp-lavita": "lavita" };
+
 import type { Media, Still, Video } from "./schema";
 export type { Media, Still, Video };
 
 /** A bare filename lives in the folder's `dir` subfolder; a name with a "/" is a path from the folder ("./x" = the folder itself). */
 const fileUrl = (project: string, dir: "stills" | "video", file: string) =>
-  `${CDN}/${folderOf(project)}/${file.includes("/") ? file.split("/").filter((x) => x !== ".").map(encodeURIComponent).join("/") : `${dir}/${encodeURIComponent(file)}`}`;
+  `${SHARED_FOLDERS.includes(project) || project in SHARED_ALIASES ? SHARED_CDN : CDN}/${folderOf(SHARED_ALIASES[project] ?? project)}/${file.includes("/") ? file.split("/").filter((x) => x !== ".").map(encodeURIComponent).join("/") : `${dir}/${encodeURIComponent(file)}`}`;
 
 export const stillUrl = (m: Pick<Still, "project" | "file">) => fileUrl(m.project, "stills", m.file);
 

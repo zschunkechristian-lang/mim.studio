@@ -81,106 +81,229 @@
       "poster": "MIM.lavita.30s_3x2_v037_h264_noText.poster.jpg"
     },
     {
-      "id": "s0001f",
+      "id": "7c722b34",
       "type": "statement",
-      "from": 1,
-      "to": 10,
-      "align": "start",
-      "text": "In the middle of winter, right before Christmas we sought refuge in creating a digital spring that wasn't supposed to feel digital at all."
+      "from": 2,
+      "to": 11,
+      "align": "center",
+      "text": "Our team brought the concept to life and filled the world with lovingly handcrafted details."
     },
     {
-      "id": "s0001g",
-      "type": "statement",
-      "from": 1,
-      "to": 6,
-      "align": "start",
-      "text": "Half the fun was in reintroducing analog imperfections to our perfect digital images."
+      "id": "25d5dc4a",
+      "type": "carousel",
+      "frames": [
+        "lavita_frame_105.jpg",
+        "lavita_frame_106.jpg",
+        "lavita_frame_107.jpg",
+        "lavita_frame_108.jpg",
+        "lavita_frame_109.jpg",
+        "lavita_frame_110.jpg",
+        "lavita_frame_111.jpg",
+        "lavita_frame_101.jpg",
+        "lavita_frame_102.jpg",
+        "lavita_frame_103.jpg",
+        "lavita_frame_104.jpg"
+      ],
+      "project": "cp-lavita"
     },
     {
-      "id": "s0001h",
+      "id": "00ccfb0d",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "center",
+      "text": "**process**"
+    },
+    {
+      "id": "79e9fdad",
       "type": "row",
+      "ratio": 1.778,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "cp-lavita",
+            "file": "lavita_clip_12_h264.mp4",
+            "webm": "lavita_clip_12_av1.webm",
+            "poster": "lavita_clip_12_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ab912f91",
+      "type": "film",
+      "project": "cp-lavita",
+      "file": "lavita_clip_03_h264.mp4",
+      "webm": "lavita_clip_03_av1.webm",
+      "poster": "lavita_clip_03_poster.jpg"
+    },
+    {
+      "id": "86de63fc",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "Bringing these characters to life was a labour of love for the whole team. Careful planning and pre-production allowed us to punch above our weight."
+    },
+    {
+      "id": "22aefd3a",
+      "type": "carousel",
+      "frames": [
+        "lavita_frame_012.jpg",
+        "lavita_frame_042.jpg",
+        "lavita_frame_043.jpg",
+        "lavita_frame_044.jpg",
+        "lavita_frame_036.jpg",
+        "lavita_frame_051.jpg",
+        "lavita_frame_048.jpg",
+        "lavita_frame_068.jpg",
+        "lavita_frame_070.jpg",
+        "lavita_frame_084.jpg",
+        "lavita_frame_087.jpg",
+        "lavita_frame_093.jpg",
+        "lavita_frame_098.jpg",
+        "lavita_frame_099.jpg"
+      ],
+      "project": "cp-lavita"
+    },
+    {
+      "id": "0460afb2",
+      "type": "row",
+      "ratio": 2.975,
       "cells": [
         {
           "span": 4,
           "media": {
-            "kind": "still",
-            "project": "zdf",
-            "file": "./ZDF_Ostern_2025_BTS_F12.jpg"
+            "kind": "video",
+            "project": "cp-lavita",
+            "file": "lavita_clip_08_h264.mp4",
+            "webm": "lavita_clip_08_av1.webm",
+            "poster": "lavita_clip_08_poster.jpg"
           }
         },
         {
           "span": 8,
           "media": {
-            "kind": "video",
-            "project": "zdf",
-            "file": "MIM.zdf.website.clip.03_h264.mp4",
-            "webm": "MIM.zdf.website.clip.03_av1.webm",
-            "poster": "MIM.zdf.website.clip.03.poster.jpg"
+            "kind": "still",
+            "project": "cp-lavita",
+            "file": "lavita_frame_060.jpg"
           }
         }
       ]
     },
     {
-      "id": "s0001i",
+      "id": "7b38dc53",
       "type": "row",
+      "ratio": 1.776,
       "cells": [
         {
-          "span": 3,
+          "span": 12,
           "media": {
             "kind": "still",
-            "project": "zdf",
-            "file": "./ZDF_Ostern_2025_BTS_F10.jpg"
+            "project": "cp-lavita",
+            "file": "lavita_frame_015.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3771c5fe",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "cp-lavita",
+            "file": "lavita_frame_045.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "cp-lavita",
+            "file": "lavita_clip_10_h264.mp4",
+            "webm": "lavita_clip_10_av1.webm",
+            "poster": "lavita_clip_10_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5b1403d8",
+      "type": "row",
+      "ratio": 1.537,
+      "cells": [
+        {
+          "span": 4,
+          "media": null,
+          "text": "We applied the same care to the inner world, a metaphor for the billions of cells inside us."
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "cp-lavita",
+            "file": "lavita_clip_11_h264.mp4",
+            "webm": "lavita_clip_11_av1.webm",
+            "poster": "lavita_clip_11_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d816b68c",
+      "type": "row",
+      "ratio": 1.926,
+      "cells": [
+        {
+          "span": 9,
+          "media": {
+            "kind": "still",
+            "project": "cp-lavita",
+            "file": "lavita_frame_041.jpg"
           }
         },
         {
           "span": 3,
           "media": {
-            "kind": "still",
-            "project": "zdf",
-            "file": "./ZDF_Ostern_2025_BTS_F13.jpg"
-          }
-        },
-        {
-          "span": 6,
-          "media": {
             "kind": "video",
-            "project": "zdf",
-            "file": "MIM.zdf.website.clip.06_h264.mp4",
-            "webm": "MIM.zdf.website.clip.06_av1.webm",
-            "poster": "MIM.zdf.website.clip.06.poster.jpg"
+            "project": "cp-lavita",
+            "file": "lavita_clip_04_h264.mp4",
+            "webm": "lavita_clip_04_av1.webm",
+            "poster": "lavita_clip_04_poster.jpg"
           }
         }
       ]
     },
     {
-      "id": "s0001j",
+      "id": "eb91d9a7",
       "type": "statement",
-      "from": 4,
-      "to": 12,
-      "align": "start",
-      "text": "The first seasonal animation was beloved by the audience, so we extended it for a second."
+      "from": 2,
+      "to": 11,
+      "align": "center",
+      "text": "In the end, the passion of client and artists alike paid off: a love letter to animation that stood out in a sea of sameness."
     },
     {
-      "id": "s0001k",
+      "id": "79cb6827",
       "type": "row",
+      "ratio": 1.537,
       "cells": [
         {
-          "span": 6,
+          "span": 12,
           "media": {
-            "kind": "still",
-            "project": "zdf",
-            "file": "./ZDF_Ostern_2025_BTS_F19.jpg"
+            "kind": "video",
+            "project": "cp-lavita",
+            "file": "lavita_clip_13_h264.mp4",
+            "webm": "lavita_clip_13_av1.webm",
+            "poster": "lavita_clip_13_poster.jpg"
           }
         }
       ]
-    },
-    {
-      "id": "s0001l",
-      "type": "statement",
-      "from": 1,
-      "to": 7,
-      "align": "start",
-      "text": "By keeping the structure that the audience loved the first time, we made it easy for them to reconnect."
     }
   ]
 }

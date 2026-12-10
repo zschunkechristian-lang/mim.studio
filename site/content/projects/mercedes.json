@@ -1,0 +1,410 @@
+{
+  "slug": "mercedes",
+  "title": "Mercedes-Benz – MB.OS",
+  "description": "Translating Mercedes-Benz luxury into the digital space with MB.OS: visual metaphors in metal and glass instead of feature lists.",
+  "sections": [
+    {
+      "id": "3f626ba2",
+      "type": "hero",
+      "media": {
+        "kind": "video",
+        "project": "mercedes02",
+        "file": "mercedes02_header_h264.mp4",
+        "webm": "mercedes02_header_av1.webm",
+        "poster": "mercedes02_header_poster.jpg",
+        "alt": "Animation of reflective metal and glass surfaces for Mercedes-Benz MB.OS"
+      },
+      "title": "mercedes",
+      "intro": [
+        "Mercedes asked how to translate luxury into the digital space.",
+        "Our answer was a simple visual framework. Instead of showcasing features, we created visual metaphors that capture how it feels to use them.",
+        "We tied the two worlds together by reducing the palette to metal and glass. Metal carried the physicality the brand is known for: weight, precision, the tactile world of the cars themselves. Glass stood in for the digital space: transparent, layered, a little more abstract. Together they express Mercedes' new approach to software.",
+        "The result was a visual poem and a toolkit that showed the brand in a new light."
+      ],
+      "credit": ""
+    },
+    {
+      "id": "97182c2a",
+      "type": "credits",
+      "items": [
+        {
+          "label": "Client",
+          "value": [
+            "Mercedes"
+          ]
+        },
+        {
+          "label": "Year",
+          "value": [
+            "2024"
+          ]
+        },
+        {
+          "label": "Creative & Art Direction",
+          "value": [
+            "Christian Zschunke",
+            "Gui Todorov"
+          ]
+        },
+        {
+          "label": "Producer",
+          "value": [
+            "David Adam",
+            "Jan Birkenbach",
+            "Markus Trautmann"
+          ]
+        },
+        {
+          "label": "Artists",
+          "value": [
+            "Philipp Brates",
+            "Axel Ebert",
+            "Quinten Delahaye",
+            "Saskia Kretzschmann",
+            "Robert Langnickel",
+            "Norman Struwe",
+            "Gui Todorov",
+            "Alexander Vieten",
+            "Christian Zschunke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c07d5d4",
+      "type": "film",
+      "project": "mercedes02",
+      "file": "mercedes02_master_01_h264.mp4",
+      "webm": "mercedes02_master_01_av1.webm",
+      "poster": "mercedes02_master_01_poster.jpg"
+    },
+    {
+      "id": "16752900",
+      "type": "statement",
+      "from": 3,
+      "to": 10,
+      "align": "center",
+      "text": "We wanted an animation that keeps drawing the viewer in with a hypnotic flow."
+    },
+    {
+      "id": "1d3909ed",
+      "type": "carousel",
+      "frames": [
+        "mercedes02_frame_256.jpg",
+        "mercedes02_frame_255.jpg",
+        "mercedes02_frame_258.jpg",
+        "mercedes02_frame_260.jpg",
+        "mercedes02_frame_262.jpg",
+        "mercedes02_frame_355.jpg",
+        "mercedes02_frame_359.jpg",
+        "mercedes02_frame_364.jpg",
+        "mercedes02_frame_368.jpg",
+        "mercedes02_frame_370.jpg",
+        "mercedes02_frame_371.jpg",
+        "mercedes02_frame_374.jpg",
+        "mercedes02_frame_377.jpg",
+        "mercedes02_frame_383.jpg",
+        "mercedes02_frame_387.jpg",
+        "mercedes02_frame_391.jpg",
+        "mercedes02_frame_395.jpg",
+        "mercedes02_frame_398.jpg",
+        "mercedes02_frame_408.jpg"
+      ],
+      "project": "mercedes02"
+    },
+    {
+      "id": "ae6f3d22",
+      "type": "statement",
+      "from": 1,
+      "to": 8,
+      "align": "start",
+      "text": "The reduced palette and the contrast of materials gave the whole animation a subtle, calm undertone."
+    },
+    {
+      "id": "e9336ee2",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_18.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_17.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "83ca8f25",
+      "type": "row",
+      "ratio": 3.631,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_146.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_147.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3c16f8c",
+      "type": "row",
+      "ratio": 3.631,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_53.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_34.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9998a5dd",
+      "type": "statement",
+      "from": 1,
+      "to": 12,
+      "align": "center",
+      "text": "**process**"
+    },
+    {
+      "id": "de9f459d",
+      "type": "row",
+      "ratio": 1.778,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "video",
+            "project": "mercedes02",
+            "file": "mercedes02_clip_01_h264.mp4",
+            "webm": "mercedes02_clip_01_av1.webm",
+            "poster": "mercedes02_clip_01_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "217daac7",
+      "type": "statement",
+      "from": 4,
+      "to": 12,
+      "align": "end",
+      "text": "Exploring together was as rewarding for us as for the client. Many of the visual experiments found their way into the visual framework."
+    },
+    {
+      "id": "5685ee5c",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_02.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "video",
+            "project": "mercedes02",
+            "file": "mercedes02_clip_09_h264.mp4",
+            "webm": "mercedes02_clip_09_av1.webm",
+            "poster": "mercedes02_clip_09_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7f9b5356",
+      "type": "row",
+      "ratio": 3.631,
+      "cells": [
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_07.jpg"
+          }
+        },
+        {
+          "span": 6,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_276.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "59deeb6e",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_340.jpg",
+            "optimize": false
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_281.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b5fa2d38",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_418.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_417.jpg",
+            "optimize": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "6c63a939",
+      "type": "row",
+      "ratio": 1.776,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_341.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2db96fe4",
+      "type": "row",
+      "ratio": 2.694,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "mercedes02",
+            "file": "mercedes02_clip_06_h264.mp4",
+            "webm": "mercedes02_clip_06_av1.webm",
+            "poster": "mercedes02_clip_06_poster.jpg"
+          }
+        },
+        {
+          "span": 8,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_14.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9218c43d",
+      "type": "row",
+      "ratio": 5.569,
+      "cells": [
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_97.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_106.jpg"
+          }
+        },
+        {
+          "span": 4,
+          "media": {
+            "kind": "video",
+            "project": "mercedes02",
+            "file": "mercedes02_clip_01_h264.mp4",
+            "webm": "mercedes02_clip_01_av1.webm",
+            "poster": "mercedes02_clip_01_poster.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5897224a",
+      "type": "row",
+      "ratio": 5.579,
+      "cells": [
+        {
+          "span": 12,
+          "media": {
+            "kind": "still",
+            "project": "mercedes02",
+            "file": "mercedes02_frame_16.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}
